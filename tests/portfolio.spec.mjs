@@ -32,7 +32,11 @@ test('no work history on the page; the project list opens with mouse and keyboar
   const more = page.locator('.more-projects');
   await more.locator('summary').click();
   await expect(more).toHaveAttribute('open', '');
-  await expect(page.locator('.more-projects-list a')).toHaveCount(6);
+  await expect(page.locator('.more-projects-list a')).toHaveCount(4);
+  // Archived and private repositories are not linked from the public site.
+  for (const name of ['agent-governance-gateway', 'automation-control-plane', 'brand-insight-engine']) {
+    await expect(page.locator(`a[href$="/danieloza/${name}"]`)).toHaveCount(0);
+  }
   await more.locator('summary').press('Enter');
   await expect(more).not.toHaveAttribute('open', '');
   await more.locator('summary').press('Space');
