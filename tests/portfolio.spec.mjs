@@ -72,14 +72,14 @@ test('no public CV; project links, anchors, and copy-email feedback work', async
   expect(await page.evaluate(() => navigator.clipboard.readText())).toBe('kontakt.danieldanek@gmail.com');
 });
 
-test('reduced-motion and no-JavaScript keep content accessible', async ({ page, browser }) => {
+test('reduced-motion and no-JavaScript keep content accessible', async ({ page, browser, baseURL }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/');
   expect(await page.locator('.hero').evaluate(element => getComputedStyle(element).opacity)).toBe('1');
   expect(await page.locator('html').evaluate(element => getComputedStyle(element).scrollBehavior)).toBe('auto');
-  const context = await browser.newContext({ javaScriptEnabled: false });
+  const context = await browser.newContext({ baseURL, javaScriptEnabled: false });
   const plain = await context.newPage();
-  await plain.goto('http://127.0.0.1:8766/');
+  await plain.goto('/');
   await plain.locator('.more-projects summary').click();
   await expect(plain.locator('.more-projects-list a').first()).toBeVisible();
   expect(await plain.locator('.hero').evaluate(element => getComputedStyle(element).opacity)).toBe('1');
