@@ -100,3 +100,16 @@ test('captures a readable preview in both themes', async ({ page }, testInfo) =>
   await page.locator('.projects-intro').scrollIntoViewIfNeeded();
   await page.screenshot({ path: `artifacts/${testInfo.project.name}-projects.png`, scale: 'css' });
 });
+
+test('gateway card links to the recording, release and matching evaluation', async ({ page }) => {
+  await page.goto('/#projects');
+  const card = page.locator('.project-card').filter({ hasText: 'MCP Security Gateway' });
+  const repo = 'https://github.com/danieloza/mcp-security-gateway';
+  await expect(card).toContainText('Independent R&D');
+  await expect(card.getByRole('link', { name: 'Explore Agent Lab' })).toHaveAttribute('href',
+    'https://mcp-security-gateway-sandbox.onrender.com/dashboard#agent-lab');
+  await expect(card.getByRole('link', { name: '48 tasks' })).toHaveAttribute('href',
+    repo + '/blob/v0.6.0/bench/task_holdout.md');
+  await expect(card.getByRole('link', { name: 'v0.6.0' })).toHaveAttribute('href',
+    repo + '/releases/tag/v0.6.0');
+});
