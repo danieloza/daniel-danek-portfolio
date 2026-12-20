@@ -555,10 +555,18 @@ button {
   letter-spacing: 0.025em;
   white-space: nowrap;
 }
-.strip-set b {
-  font-size: 19px;
+.strip-set .strip-mark {
+  flex: none;
+  width: 27px;
+  height: 21px;
   color: #a685c5;
-  font-weight: 400;
+}
+.back-mark {
+  display: inline-block;
+  width: 0.66em;
+  height: 0.5em;
+  margin-inline: 0.06em;
+  vertical-align: 0.06em;
 }
 .motion-backdrop {
   align-content: center;
@@ -775,8 +783,9 @@ button {
   .strip-set span {
     font-size: 20px;
   }
-  .strip-set b {
-    font-size: 14px;
+  .strip-set .strip-mark {
+    width: 20px;
+    height: 15px;
   }
   .motion-backdrop {
     bottom: 40px;
