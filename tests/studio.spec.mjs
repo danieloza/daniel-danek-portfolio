@@ -1,5 +1,12 @@
 import { test, expect } from '@playwright/test';
 
+// The portrait is drawn by software WebGL in headless Chromium. With several test pages drawing at
+// once, one animation frame can take seconds (up to 4.5 s measured), and the model can take 17 s to
+// appear. Tests that wait on the portrait therefore get triple the test time (test.slow) and these
+// waits, so they measure behaviour rather than how busy the machine is.
+const MODEL_READY = { timeout: 30_000 };
+const NEXT_FRAMES = { timeout: 15_000 };
+
 test('leads with Daniel and his work, then three flagship projects and contact', async ({ page }) => {
   const issues = [];
   page.on('pageerror', (err) => issues.push(err.message));
@@ -57,6 +64,7 @@ test('the 3D emblem starts only after the jump to the profile has finished', asy
 });
 
 test('WebGL portrait, helmet controls and scroll sequence', async ({ page }) => {
+  test.slow();
   const errors = [];
   page.on('pageerror', (error) => errors.push(error.message));
   page.on('console', (message) => {
@@ -69,7 +77,7 @@ test('WebGL portrait, helmet controls and scroll sequence', async ({ page }) => 
     await expect(page.locator('.model-poster')).toHaveCSS('opacity', '1');
     return;
   }
-  await expect(stage).toHaveClass(/has-model/, { timeout: 12000 });
+  await expect(stage).toHaveClass(/has-model/, MODEL_READY);
   await expect(canvas).toHaveCSS('opacity', '1');
   for (const name of ['Kask', 'Siatka', 'Portret']) {
     const button = page.getByRole('button', { name, exact: true });
@@ -80,9 +88,11 @@ test('WebGL portrait, helmet controls and scroll sequence', async ({ page }) => 
   await page.locator('.model-pad').press('ArrowRight');
   await page.locator('.model-pad').press('Home');
   await page.evaluate(() => window.scrollTo({ top: innerHeight * 0.6, behavior: 'instant' }));
+  // The scale changes in requestAnimationFrame, so it can lag the scroll by a slow frame.
   await expect
-    .poll(() =>
-      page.locator('.hero-scene').evaluate((node) => new DOMMatrix(getComputedStyle(node).transform).a),
+    .poll(
+      () => page.locator('.hero-scene').evaluate((node) => new DOMMatrix(getComputedStyle(node).transform).a),
+      NEXT_FRAMES,
     )
     .toBeLessThan(0.8);
   await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
@@ -91,11 +101,12 @@ test('WebGL portrait, helmet controls and scroll sequence', async ({ page }) => 
 });
 
 test('the helmet wireframe pulses over the portrait and holds still for reduced motion', async ({ page }) => {
+  test.slow();
   const canvas = page.locator('#portrait-canvas');
   async function settledPortrait() {
     await page.goto('/');
     test.skip(await canvas.evaluate((element) => !element.getContext('webgl2')), 'needs WebGL2');
-    await expect(page.locator('.portrait-stage')).toHaveClass(/has-model/, { timeout: 12_000 });
+    await expect(page.locator('.portrait-stage')).toHaveClass(/has-model/, MODEL_READY);
     await expect(page.locator('.model-poster')).toHaveCSS('opacity', '0');
     await expect(canvas).toHaveCSS('opacity', '1');
     // Let the intro animations around the portrait finish first.
