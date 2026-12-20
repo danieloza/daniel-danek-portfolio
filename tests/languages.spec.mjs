@@ -70,3 +70,21 @@ test('English 3D view offers the portrait, helmet and wireframe', async ({ page 
     await expect(controls.locator('[aria-pressed="true"]')).toHaveCount(1);
   }
 });
+
+test('keeps the role, client work and independent evaluation consistent', async ({ page }) => {
+  for (const path of ['/', '/en.html', '/engineering.html']) {
+    await page.goto(path);
+    const archive = path === '/engineering.html';
+    const polish = path === '/';
+    await expect(page).toHaveTitle(/Agentic AI & Python Backend/);
+    await expect(page.locator(archive ? '.role-label' : '.hero-role')).toHaveText('Agentic AI & Python Backend');
+    const body = page.locator('main');
+    await expect(body).toContainText('Azure Container Registry');
+    await expect(body).toContainText(polish ? 'w pełni zdalną' : 'fully remote');
+    await expect(body).toContainText('B2B');
+    const result = page.locator(archive ? '.project-card' : '.project-results').first();
+    await expect(result).toContainText(polish ? 'z 23 do 29' : 'from 23 to 29');
+    await expect(result).toContainText(polish ? /pięć razy/i : /five (times|wrong reads)/i);
+    await expect(page.locator('a[download], a[href$=".pdf"]')).toHaveCount(0);
+  }
+});

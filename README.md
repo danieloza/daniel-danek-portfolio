@@ -48,19 +48,7 @@ All site assets are served locally; the page makes no third-party requests until
 
 ## Positioning
 
-The site is optimized to present a backend-first profile focused on:
-
-- FastAPI services
-- AI governance platforms
-- AI runtime control planes
-- private, self-hostable AI workspaces with bring-your-own providers
-- RAG and agentic AI workflow systems
-- secure tool access and MCP governance
-- auditability and replay workflows
-- observability dashboards and quality gates
-- operator-facing internal tools
-- practical backend systems around AI
-- a company-neutral page: work history stays in the CV
+The portfolio focuses on Agentic AI and Python Backend. The bilingual introduction covers client work on document processing and Azure deployments. The project cards show independent work with FastAPI, LangGraph, MCP and OpenTelemetry. Keep the scope of each evaluation and the remaining errors visible.
 
 The landing page features MCP Security Gateway, MeshKeep and Regulated AI Agent Platform.
 

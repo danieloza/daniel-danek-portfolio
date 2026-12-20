@@ -5,15 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#09090c" />
     <meta name="color-scheme" content="dark" />
-    <title>DANIELOZA | Daniel Danek · AI Engineer</title>
+    <title>Daniel Danek | Agentic AI &amp; Python Backend · DANIELOZA</title>
     <meta
       name="description"
-      content="Daniel Danek. Backend w Pythonie, systemy RAG i narzędzia dla agentów AI. Poznaj wybrane projekty i skontaktuj się w sprawie współpracy."
+      content="Daniel Danek, AI Engineer. Tworzę backend w Pythonie i narzędzia dla agentów AI. Zobacz, jak w FastAPI i LangGraph testuję dostęp do dokumentów."
     />
-    <meta property="og:title" content="DANIELOZA | Daniel Danek · AI Engineer" />
+    <meta property="og:title" content="Daniel Danek | Agentic AI &amp; Python Backend · DANIELOZA" />
     <meta
       property="og:description"
-      content="Interaktywne portfolio Daniela Danka. Python, backend i systemy agentowe."
+      content="Daniel Danek. Agentic AI i backend w Pythonie. FastAPI, LangGraph, MCP i Azure."
     />
     <meta property="og:type" content="website" />
     <link rel="alternate" hreflang="pl" href="./" />
@@ -85,8 +85,8 @@
                   <span class="triple-slash" aria-hidden="true"><i></i><i></i><i></i></span> DANIEL DANEK
                 </p>
                 <p class="hero-role" lang="en">
-                  AI Engineer <span>&amp;</span><br />
-                  Backend Developer
+                  Agentic AI <span>&amp;</span><br />
+                  Python Backend
                 </p>
                 <div class="hero-actions">
                   <a class="primary-action" href="#profil"
@@ -149,7 +149,7 @@
             <div class="strip-track">
               <div class="strip-set">
                 <span>PYTHON</span><b>✳</b><span>SYSTEMY AGENTOWE</span><b>✳</b><span>FASTAPI</span><b>✳</b
-                ><span>RAG</span><b>✳</b><span>MCP</span><b>✳</b><span>AZURE AI</span><b>✳</b>
+                ><span>LANGGRAPH</span><b>✳</b><span>RAG</span><b>✳</b><span>MCP</span><b>✳</b><span>AZURE AI</span><b>✳</b>
               </div>
             </div>
           </div>
@@ -166,13 +166,10 @@
             <div class="folio-index"><span class="folio-index-mark" aria-hidden="true"></span> O mnie</div>
             <h2 class="folio-title" id="profile-title">Daniel Danek<span>.</span></h2>
             <p class="folio-profile-lead">
-              Studiowałem psychologię na Uniwersytecie Wrocławskim. Dziś projektuję systemy AI i piszę backend
-              w Pythonie.
+              Tworzę backend w Pythonie dla agentów AI. Sprawdzam, czy agent otworzył dokument, o który prosił użytkownik.
             </p>
             <p class="folio-profile-copy">
-              Zaczynam od rozmowy o tym, jak wygląda czyjś dzień pracy. W firmie usługowej pomagam rozliczać
-              wizyty. W aplikacji do analizy dokumentów zależy mi na tym, żeby użytkownik mógł łatwo sprawdzić
-              kwotę w pliku źródłowym.
+              Dla klienta pisałem kod do sprawdzania danych z plików PDF i Excela. Gdy dane wymagały wyjaśnienia, aplikacja kierowała dokument do człowieka. W projekcie open source badam, co się dzieje, gdy agent wybierze niewłaściwy plik, choć ma prawo go odczytać.
             </p>
             <div class="profile-links">
               <a href="https://www.linkedin.com/in/daniel-danek-aa3853231/"
@@ -197,23 +194,19 @@
             <details open>
               <summary>Backend i wdrożenia w Azure</summary>
               <p>
-                Tworzę API w Pythonie i FastAPI. Zbudowałem aplikację do przetwarzania plików PDF i arkuszy
-                Excela. Brałem też udział we wdrożeniu aplikacji klienta w Azure.
+                Buduję API w FastAPI. Przy wdrożeniu aplikacji klienta w Azure diagnozowałem problemy z pobieraniem obrazów z Azure Container Registry przez klaster AKS. Sprawdzałem uprawnienia tożsamości zarządzanej.
               </p>
             </details>
             <details>
               <summary>Wyszukiwanie i agenci AI</summary>
               <p>
-                Łączę modele z dokumentami i narzędziami firmowymi. Projektuję wyszukiwanie ze wskazaniem
-                źródeł i ustalam, kiedy agent potrzebuje zgody użytkownika na wykonanie operacji.
+                W LangGraph łączę agenta z narzędziami MCP. Sprawdzam argumenty każdego wywołania. Dzięki OpenTelemetry porównuję żądanie agenta z operacją, którą wykonała usługa.
               </p>
             </details>
             <details>
               <summary>Automatyzacja codziennej pracy</summary>
               <p>
-                Buduję i utrzymuję narzędzia dla małych firm usługowych. Pomagają obsługiwać rezerwacje,
-                wystawiać faktury i sprawdzać dzienny utarg. Przy pracy z dokumentami łączę OCR z ręczną
-                weryfikacją danych.
+                Dla lokalnych firm tworzę narzędzia do obsługi rezerwacji i rozliczeń. Dla salonu zbudowałem aplikację do umawiania wizyt oraz boty na Telegramie do rejestrowania faktur i raportowania dziennego utargu.
               </p>
             </details>
           </div>
@@ -253,14 +246,12 @@
                 <p class="folio-category">Bezpieczeństwo agentów</p>
                 <h3><a href="https://github.com/danieloza/mcp-security-gateway">MCP Security Gateway</a></h3>
                 <p class="folio-description">
-                  Zbudowałem bramkę, która sprawdza, czy agent może wykonać daną operację. W demo agent szuka
-                  faktury i wybiera potwierdzenie zapłaty.
+                  Moja bramka w FastAPI sprawdza narzędzie i argumenty wywołania. W nagranym demo agent zamiast faktury wybiera potwierdzenie zapłaty. Po odmowie może raz poprawić wybór.
                 </p>
                 <details class="project-results">
                   <summary>Wyniki 48 zadań testowych</summary>
                   <p>
-                    Przy dostępie do katalogu jedna korekta ścieżki zwiększyła liczbę poprawnych odczytów z 23
-                    do 29. Agent wciąż pięć razy otworzył inny plik z tego samego katalogu.
+                    W 48 syntetycznych zadaniach jedna próba po odmowie zwiększyła liczbę poprawnych odczytów z 23 do 29 bez rozszerzania uprawnień. Pięć razy agent otworzył niewłaściwy plik w dozwolonym katalogu.
                   </p>
                   <div class="project-references">
                     <a href="https://github.com/danieloza/mcp-security-gateway/blob/v0.6.0/bench/task_holdout.md"
@@ -405,7 +396,7 @@
           <div class="folio-contact-main">
             <div>
               <h2 class="folio-title" id="contact-title">Porozmawiajmy<span>.</span></h2>
-              <p>Szukasz AI Engineera lub programisty Pythona? Pracuję zdalnie i we Wrocławiu.</p>
+              <p>Pracuję we Wrocławiu. Szukam zespołu, który rozwija agentów AI lub backend w Pythonie. Preferuję pracę w pełni zdalną, rozważam też hybrydę na B2B.</p>
             </div>
             <a
               class="folio-mail-button"
