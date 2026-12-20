@@ -4,7 +4,7 @@ test('loads with local assets, no JS errors, and no horizontal overflow', async 
   const errors = [];
   page.on('pageerror', error => errors.push(error.message));
   page.on('response', response => { if (response.status() >= 400 && response.url().startsWith('http://127.0.0.1')) errors.push(response.url()); });
-  await page.goto('/');
+  await page.goto('/engineering.html');
   await expect(page.getByRole('heading', { level: 1 })).toHaveText("Hi, I'm Daniel.");
   await expect(page.locator('.brand img')).toHaveAttribute('src', './assets/images/daniel-avatar.png');
   await expect(page.locator('link[rel="icon"]')).toHaveAttribute('href', './assets/images/daniel-avatar.png');
@@ -23,7 +23,7 @@ test('loads with local assets, no JS errors, and no horizontal overflow', async 
 });
 
 test('no work history on the page; the project list opens with mouse and keyboard', async ({ page }) => {
-  await page.goto('/');
+  await page.goto('/engineering.html');
   // Employment is described only in tailored CVs, never on the public site.
   await expect(page.locator('#experience')).toHaveCount(0);
   await expect(page.getByRole('heading', { name: 'Experience', exact: true })).toHaveCount(0);
@@ -45,7 +45,7 @@ test('no work history on the page; the project list opens with mouse and keyboar
 
 test('theme respects system preference and persists a manual choice', async ({ page }) => {
   await page.emulateMedia({ colorScheme: 'dark' });
-  await page.goto('/');
+  await page.goto('/engineering.html');
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
   await page.getByRole('button', { name: 'Switch to light theme' }).click();
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'light');
@@ -57,7 +57,7 @@ test('theme respects system preference and persists a manual choice', async ({ p
 
 test('no public CV; project links, anchors, and copy-email feedback work', async ({ page, context }) => {
   await context.grantPermissions(['clipboard-read', 'clipboard-write']);
-  await page.goto('/');
+  await page.goto('/engineering.html');
   await expect(page.getByRole('link', { name: 'Download CV' })).toHaveCount(0);
   await expect(page.locator('a[download], a[href$=".pdf"]')).toHaveCount(0);
   const pdf = await page.request.get('/assets/Daniel_Danek_CV.pdf');
@@ -74,12 +74,12 @@ test('no public CV; project links, anchors, and copy-email feedback work', async
 
 test('reduced-motion and no-JavaScript keep content accessible', async ({ page, browser, baseURL }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });
-  await page.goto('/');
+  await page.goto('/engineering.html');
   expect(await page.locator('.hero').evaluate(element => getComputedStyle(element).opacity)).toBe('1');
   expect(await page.locator('html').evaluate(element => getComputedStyle(element).scrollBehavior)).toBe('auto');
   const context = await browser.newContext({ baseURL, javaScriptEnabled: false });
   const plain = await context.newPage();
-  await plain.goto('/');
+  await plain.goto('/engineering.html');
   await plain.locator('.more-projects summary').click();
   await expect(plain.locator('.more-projects-list a').first()).toBeVisible();
   expect(await plain.locator('.hero').evaluate(element => getComputedStyle(element).opacity)).toBe('1');
@@ -88,7 +88,7 @@ test('reduced-motion and no-JavaScript keep content accessible', async ({ page, 
 
 test('captures a readable preview in both themes', async ({ page }, testInfo) => {
   await page.emulateMedia({ colorScheme: 'light', reducedMotion: 'reduce' });
-  await page.goto('/');
+  await page.goto('/engineering.html');
   for (const image of await page.locator('img').all()) {
     await image.scrollIntoViewIfNeeded();
     await expect.poll(() => image.evaluate(element => element.complete && element.naturalWidth > 0)).toBe(true);
@@ -102,7 +102,7 @@ test('captures a readable preview in both themes', async ({ page }, testInfo) =>
 });
 
 test('gateway card links to the recording, release and matching evaluation', async ({ page }) => {
-  await page.goto('/#projects');
+  await page.goto('/engineering.html#projects');
   const card = page.locator('.project-card').filter({ hasText: 'MCP Security Gateway' });
   const repo = 'https://github.com/danieloza/mcp-security-gateway';
   await expect(card).toContainText('Independent R&D');

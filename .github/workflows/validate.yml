@@ -17,3 +17,5 @@ jobs:
       - run: npm run assets
       - run: npx playwright install --with-deps chromium
       - run: npm run check
+        env:
+          SERVE_DIR: dist

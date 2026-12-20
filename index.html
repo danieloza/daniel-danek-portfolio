@@ -1,137 +1,438 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="color-scheme" content="light dark">
-  <title>Daniel Danek | Python Backend &amp; AI Engineer</title>
-  <meta name="description" content="Python backend and AI engineer working with Azure AI, FastAPI, RAG, secure agent systems, and practical business automation.">
-  <meta property="og:title" content="Daniel Danek | Python Backend &amp; AI Engineer">
-  <meta property="og:description" content="Python, Azure AI, and agent systems. Selected projects and concrete examples of my work.">
-  <meta property="og:type" content="website">
-  <meta property="og:image" content="https://danieloza.github.io/daniel-danek-portfolio/assets/images/og-card.svg">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Daniel Danek | Python Backend &amp; AI Engineer">
-  <meta name="twitter:description" content="Python, Azure AI, and agent systems. Selected projects and concrete examples of my work.">
-  <meta name="twitter:image" content="https://danieloza.github.io/daniel-danek-portfolio/assets/images/og-card.svg">
-  <link rel="icon" href="./assets/images/daniel-avatar.png" type="image/png" sizes="320x320">
-  <link rel="preload" href="./assets/fonts/geist-variable.woff2" as="font" type="font/woff2" crossorigin>
-  <script src="./assets/js/theme-init.js"></script>
-  <link rel="stylesheet" href="./assets/css/styles.css">
-  <script src="./assets/js/main.js" defer></script>
-</head>
-<body>
-  <a class="skip-link" href="#main-content">Skip to content</a>
-  <div class="page-shell" id="top">
-    <header class="site-header">
-      <a class="brand" href="#top" aria-label="Daniel Danek home"><img src="./assets/images/daniel-avatar.png" alt="" width="32" height="32"><span>Daniel Danek</span></a>
-      <a class="text-link header-link" href="#contact">Contact <svg class="icon" aria-hidden="true"><use href="./assets/icons/tabler-sprite.svg#arrow-up-right"></use></svg></a>
-    </header>
-    <main id="main-content">
-      <section class="hero reveal" aria-labelledby="intro-heading">
-        <div class="hero-copy">
-          <p class="role-label">Python Backend &amp; AI Engineer</p>
-          <h1 id="intro-heading">Hi, I'm Daniel.</h1>
-          <p class="hero-text">I build Python backends, AI agent systems, and Azure prototypes with clear permissions, traceable decisions, and automated tests.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#projects">Explore projects <svg class="icon" aria-hidden="true"><use href="./assets/icons/tabler-sprite.svg#arrow-up-right"></use></svg></a>
-            <a class="button button-secondary" href="https://github.com/danieloza" target="_blank" rel="noopener noreferrer">View GitHub <svg class="icon" aria-hidden="true"><use href="./assets/icons/tabler-sprite.svg#arrow-up-right"></use></svg></a>
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#09090c" />
+    <meta name="color-scheme" content="dark" />
+    <title>DANIELOZA | Daniel Danek · AI Engineer</title>
+    <meta
+      name="description"
+      content="Daniel Danek. Backend w Pythonie, systemy RAG i narzędzia dla agentów AI. Poznaj wybrane projekty i skontaktuj się w sprawie współpracy."
+    />
+    <meta property="og:title" content="DANIELOZA | Daniel Danek · AI Engineer" />
+    <meta
+      property="og:description"
+      content="Interaktywne portfolio Daniela Danka. Python, backend i systemy agentowe."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="alternate" hreflang="pl" href="./" />
+    <link rel="alternate" hreflang="en" href="./en.html" />
+    <link rel="icon" href="./assets/images/danieloza-mark.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="./assets/fonts/barlow-condensed-latin-800-italic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="preload" href="./assets/portrait/danieloza.webp" as="image" type="image/webp" />
+    <link rel="stylesheet" href="./assets/css/studio.css" />
+    <link rel="stylesheet" href="./assets/css/sections.css" />
+    <script type="module" src="./assets/js/studio.js"></script>
+  </head>
+  <body>
+    <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="mark" viewBox="0 0 42 32">
+        <path
+          d="M8 3h18c10 0 15.5 6.7 12.5 14.8C35.7 25.3 30 29 20 29H2l3.2-8h16.2c4 0 7.3-1.6 8.7-5s-.5-5.3-4.9-5.3H14.6L8 3Z"
+          fill="currentColor"
+        />
+        <path d="m8.2 12 6.8 7.1H2.9L5.7 12z" fill="currentColor" />
+      </symbol>
+      <symbol id="arr-ne" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" /></symbol>
+      <symbol id="arr-down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7" /></symbol>
+      <symbol id="cube" viewBox="0 0 24 24">
+        <path d="m12 2 9 5v10l-9 5-9-5V7Zm-8.5 5 8.5 5 8.5-5M12 12v9" />
+      </symbol>
+      <symbol id="mesh" viewBox="0 0 24 24"><path d="m12 3 10 17H2Zm0 0v10m-9.5 7 9.5-7 9.5 7" /></symbol>
+    </svg>
+    <a class="skip" href="#profil">Przejdź do profilu</a>
+    <header class="masthead">
+      <div class="mast-inner">
+        <a class="identity" href="#start" aria-label="DANIELOZA, początek strony"
+          ><svg aria-hidden="true"><use href="#mark" /></svg
+          ><span>DANIELOZA<span class="brand-period">.</span></span></a
+        >
+        <nav class="chapter-nav" aria-label="Główna nawigacja">
+          <a href="#start" aria-current="location">Start</a><a href="#profil">O mnie</a
+          ><a href="#projekty">Projekty</a>
+        </nav>
+        <div class="mast-actions">
+          <div class="languages" role="group" aria-label="Język strony">
+            <a href="./" lang="pl" hreflang="pl" aria-label="Polski" aria-current="page">PL</a>
+            <a href="./en.html" lang="en" hreflang="en" aria-label="English">EN</a>
           </div>
+          <a class="contact-nav" href="#kontakt"
+            >Kontakt <svg class="arrow" aria-hidden="true"><use href="#arr-ne" /></svg
+          ></a>
         </div>
-        <img class="avatar" src="./assets/images/daniel-avatar.png" width="112" height="112" alt="Daniel's GitHub profile illustration" fetchpriority="high">
-      </section>
-      <section class="section about-section reveal" id="about" aria-labelledby="about-heading">
-        <h2 id="about-heading">About</h2>
-        <p>I work at the intersection of <strong>Python backend engineering and practical AI systems</strong>. My work spans Azure AI prototypes, RAG, controlled tool execution, and business automation. I care about what happens beyond the demo: who can access a tool, where an answer comes from, and how to test a decision.</p>
-        <p>Based near Wrocław, Poland. Open to fully remote engineering work.</p>
-      </section>
-      <section class="section reveal" id="stack" aria-labelledby="stack-heading">
-        <h2 id="stack-heading">Stack</h2>
-        <div class="skill-groups">
-          <div><h3>Backend</h3><div class="tags skills"><span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>SQL</span><span>Redis</span><span>REST APIs</span><span>Pytest</span></div></div>
-          <div><h3>AI &amp; agents</h3><div class="tags skills"><span>Azure OpenAI</span><span>Azure AI Search</span><span>RAG</span><span>MCP</span><span>LangGraph</span><span>LangChain</span><span>FAISS</span><span>Policy &amp; approvals</span></div></div>
-          <div><h3>Cloud &amp; delivery</h3><div class="tags skills"><span>Docker</span><span>OpenTelemetry</span><span>AKS workloads</span><span>ACR</span><span>Terraform</span><span>Key Vault</span><span>Managed Identity</span><span>Microsoft Entra ID</span><span>Git</span><span>Playwright</span></div></div>
-          <div><h3>Application tooling</h3><div class="tags skills"><span>JavaScript</span><span>TypeScript</span><span>React</span><span>Node.js</span><span>SQLite</span><span>Bash</span><span>Azure Static Web Apps</span></div></div>
-        </div>
-        <p class="section-note">My Kubernetes work focuses on running and diagnosing AKS workloads. Terraform experience includes working with existing infrastructure definitions.</p>
-      </section>
-      <section class="section projects-section reveal" id="projects" aria-labelledby="projects-heading">
-        <div class="projects-intro"><span class="section-badge">Selected projects</span><h2 id="projects-heading">Things I've built.</h2><p>Independent projects in AI governance, retrieval, and developer tooling. Explore the code, architecture, and tests.</p></div>
-        <div class="project-grid">
-          <article class="project-card">
-            <a class="project-image" href="https://mcp-security-gateway-sandbox.onrender.com/dashboard#agent-lab" target="_blank" rel="noopener noreferrer" aria-label="Inspect the MCP Security Gateway recording"><img src="./assets/images/agent-lab-v060.png" alt="The gateway denies a document path, then executes one corrected read in Agent Lab" width="1332" height="1069" loading="lazy"></a>
-            <div class="project-content">
-              <p class="project-kind">Independent R&amp;D · v0.6.0</p>
-              <h3>MCP Security Gateway</h3>
-              <p>The user asked for an invoice. The agent picked a payment confirmation. Step through the recorded run to see why the gateway blocked the first call and allowed one corrected read.</p>
-              <p>I built task permissions, argument checks and audit logging in FastAPI. In 48 new synthetic tasks with directory access, one correction raised correct reads from 23 to 29. Five wrong reads remained within the allowed directory.</p>
-              <div class="tags"><span>Python</span><span>FastAPI</span><span>MCP</span><span>LangGraph</span><span>OpenTelemetry</span></div>
-              <div class="project-links">
-                <a class="project-link" href="https://mcp-security-gateway-sandbox.onrender.com/dashboard#agent-lab" target="_blank" rel="noopener noreferrer">Explore Agent Lab <svg class="icon" aria-hidden="true"><use href="./assets/icons/tabler-sprite.svg#arrow-up-right"></use></svg></a>
-                <a class="project-link secondary-link" href="https://github.com/danieloza/mcp-security-gateway" target="_blank" rel="noopener noreferrer">Source <svg class="icon" aria-hidden="true"><use href="./assets/icons/tabler-sprite.svg#arrow-up-right"></use></svg></a>
-                <a class="project-link secondary-link" href="https://github.com/danieloza/mcp-security-gateway/blob/v0.6.0/bench/task_holdout.md" target="_blank" rel="noopener noreferrer">48 tasks <svg class="icon" aria-hidden="true"><use href="./assets/icons/tabler-sprite.svg#arrow-up-right"></use></svg></a>
-                <a class="project-link secondary-link" href="https://github.com/danieloza/mcp-security-gateway/releases/tag/v0.6.0" target="_blank" rel="noopener noreferrer">v0.6.0 <svg class="icon" aria-hidden="true"><use href="./assets/icons/tabler-sprite.svg#arrow-up-right"></use></svg></a>
-                <a class="project-link secondary-link" href="https://github.com/danieloza/mcp-security-gateway/tree/3dba27e79a78b803b9617888e0ece5a905755e4b/examples/tls_migration" target="_blank" rel="noopener noreferrer">TLS lab <svg class="icon" aria-hidden="true"><use href="./assets/icons/tabler-sprite.svg#arrow-up-right"></use></svg></a>
-                <a class="project-link secondary-link" href="https://dev.to/danieloza/i-replayed-29907-tool-poisoning-responses-through-my-mcp-gateway-twice-576e" target="_blank" rel="noopener noreferrer">MCPTox write-up <svg class="icon" aria-hidden="true"><use href="./assets/icons/tabler-sprite.svg#arrow-up-right"></use></svg></a>
-                <a class="project-link secondary-link" href="https://dev.to/danieloza/your-mcp-server-can-change-its-tools-after-you-review-them-2kpm" target="_blank" rel="noopener noreferrer">Tool integrity <svg class="icon" aria-hidden="true"><use href="./assets/icons/tabler-sprite.svg#arrow-up-right"></use></svg></a>
+      </div>
+    </header>
+    <main>
+      <div class="intro-run" id="start">
+        <section class="intro" aria-labelledby="intro-name">
+          <div class="motion-backdrop" aria-hidden="true">
+            <div class="back-type">DANIELOZA ✳ DANIELOZA ✳ DANIELOZA ✳ DANIELOZA ✳</div>
+            <div class="back-type">AI ENGINEER / PYTHON / AI ENGINEER / PYTHON / AI ENGINEER / PYTHON /</div>
+          </div>
+          <div class="hero-scene">
+            <div class="atmosphere" aria-hidden="true"></div>
+            <div class="dot-field" aria-hidden="true"></div>
+            <div class="hero-inner">
+              <div class="hero-copy">
+                <p class="intro-kicker">
+                  <span class="triple-slash" aria-hidden="true"><i></i><i></i><i></i></span> DANIEL DANEK
+                </p>
+                <p class="hero-role" lang="en">
+                  AI Engineer <span>&amp;</span><br />
+                  Backend Developer
+                </p>
+                <div class="hero-actions">
+                  <a class="primary-action" href="#profil"
+                    >Poznaj mnie <svg class="arrow" aria-hidden="true"><use href="#arr-down" /></svg
+                  ></a>
+                </div>
+              </div>
+              <div class="portrait-stage" role="group" aria-label="Interaktywny portret Daniela Danka">
+                <div class="orbital-plate" aria-hidden="true"><canvas id="orbits"></canvas></div>
+                <div class="model-pad">
+                  <div class="model-plane">
+                    <img
+                      class="model-poster"
+                      draggable="false"
+                      width="1196"
+                      height="1360"
+                      src="./assets/portrait/danieloza.webp"
+                      fetchpriority="high"
+                      alt="Cyfrowe popiersie Daniela. Metaliczne płaszczyzny twarzy odbijają błękitne i fioletowe światło."
+                    />
+                    <canvas id="portrait-canvas" aria-hidden="true"></canvas>
+                  </div>
+                </div>
+                <div class="viewer-toolbar" hidden>
+                  <span class="orbit-help" id="orbit-help"
+                    >Przesuń po twarzy,<br />
+                    żeby odsłonić kask.</span
+                  >
+                  <div class="mode-group" role="group" aria-label="Wygląd portretu">
+                    <button type="button" data-mode="model" aria-pressed="true">
+                      <svg aria-hidden="true"><use href="#cube" /></svg>Portret
+                    </button>
+                    <button type="button" data-mode="helmet" aria-pressed="false">
+                      <svg aria-hidden="true" viewBox="0 0 24 24">
+                        <path d="M21 13c0-6-4-10-9-10a9 9 0 0 0-9 9v5l3 4h13l2-4zM3 11h12l-2 5H3" /></svg
+                      >Kask
+                    </button>
+                    <button type="button" data-mode="wire" aria-pressed="false">
+                      <svg aria-hidden="true"><use href="#mesh" /></svg>Siatka
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <h1 id="intro-name">DANIELOZA<span aria-hidden="true">.</span></h1>
+              <a class="chapter-cue" href="#profil"
+                ><span class="cue-icon"
+                  ><svg class="arrow" aria-hidden="true"><use href="#arr-down" /></svg></span
+                ><span>PRZEWIŃ W DÓŁ</span></a
+              >
+            </div>
+            <div class="scene-progress" aria-hidden="true"><i></i></div>
+          </div>
+          <svg class="autograph" viewBox="0 0 760 280" aria-hidden="true">
+            <path
+              pathLength="1"
+              d="M22 208C229 153 300 18 257 48C212 79 113 261 161 239C233 205 443 69 319 36C229 12 104 118 133 124C166 130 236 59 288 49M233 206C283 153 308 131 315 135C333 145 259 200 267 201C286 203 323 178 351 151C385 119 380 155 350 177C324 195 405 146 435 127C454 115 403 172 421 164C475 141 620 -1 541 48C499 74 397 195 465 161C497 145 519 123 542 110C574 91 532 138 545 129C566 116 605 72 629 83C643 95 560 155 591 137C621 119 715 84 737 85M173 261C302 214 536 166 698 137"
+            />
+          </svg>
+          <div class="skill-strip" aria-label="Technologie i specjalizacje">
+            <div class="strip-track">
+              <div class="strip-set">
+                <span>PYTHON</span><b>✳</b><span>SYSTEMY AGENTOWE</span><b>✳</b><span>FASTAPI</span><b>✳</b
+                ><span>RAG</span><b>✳</b><span>MCP</span><b>✳</b><span>AZURE AI</span><b>✳</b>
               </div>
             </div>
-          </article>
-          <article class="project-card">
-            <a class="project-image" href="https://github.com/danieloza/meshkeep" target="_blank" rel="noopener noreferrer" aria-label="Explore MeshKeep"><img src="./assets/images/meshkeep.svg" alt="MeshKeep private AI workspace product overview" width="1600" height="900" loading="lazy"></a>
-            <div class="project-content"><p class="project-kind">Independent product</p><h3>MeshKeep</h3><p>A self-hostable AI workspace for small teams, with private projects, role-based sharing, encrypted provider keys, usage limits, and folder sync.</p><div class="tags"><span>TypeScript</span><span>React</span><span>Cloudflare</span></div><div class="project-links"><a class="project-link" href="https://github.com/danieloza/meshkeep" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="./assets/icons/tabler-sprite.svg#brand-github"></use></svg>Source</a><a class="project-link secondary-link" href="https://github.com/danieloza/meshkeep#product-tour" target="_blank" rel="noopener noreferrer">Product tour <svg class="icon" aria-hidden="true"><use href="./assets/icons/tabler-sprite.svg#arrow-up-right"></use></svg></a></div></div>
-          </article>
-          <article class="project-card">
-            <a class="project-image" href="https://github.com/danieloza/regulated-ai-agent-platform" target="_blank" rel="noopener noreferrer" aria-label="Explore Regulated AI Agent Platform"><img src="./assets/images/regulated-ai-dashboard.png" alt="Regulated AI Agent Platform operator dashboard" width="1600" height="1000" loading="lazy"></a>
-            <div class="project-content"><p class="project-kind">Independent R&amp;D</p><h3>Regulated AI Agent Platform</h3><p>Source-bound RAG, scoped tools, human approvals, policy replay and diff, risk scoring, and exportable audit evidence.</p><div class="tags"><span>Python</span><span>FastAPI</span><span>React</span><span>RAG</span></div><a class="project-link" href="https://github.com/danieloza/regulated-ai-agent-platform" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="./assets/icons/tabler-sprite.svg#brand-github"></use></svg>Source <svg class="icon" aria-hidden="true"><use href="./assets/icons/tabler-sprite.svg#arrow-up-right"></use></svg></a></div>
-          </article>
-          <article class="project-card">
-            <a class="project-image" href="https://github.com/danieloza/danex-rag-service" target="_blank" rel="noopener noreferrer" aria-label="Explore Danex RAG Service"><img src="./assets/images/danex-rag-service.png" alt="Danex RAG Service retrieval console" width="1600" height="900" loading="lazy"></a>
-            <div class="project-content"><p class="project-kind">Independent R&amp;D</p><h3>Danex RAG Service</h3><p>A hybrid RAG backend combining semantic retrieval and SQL-backed answers, with citations, ingestion history, and evaluation signals.</p><div class="tags"><span>FastAPI</span><span>FAISS</span><span>SQL</span><span>Evaluation</span></div><a class="project-link" href="https://github.com/danieloza/danex-rag-service" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="./assets/icons/tabler-sprite.svg#brand-github"></use></svg>Source <svg class="icon" aria-hidden="true"><use href="./assets/icons/tabler-sprite.svg#arrow-up-right"></use></svg></a></div>
-          </article>
-          <article class="project-card">
-            <a class="project-image" href="https://github.com/danieloza/agentic-governance-intelligence-platform" target="_blank" rel="noopener noreferrer" aria-label="Explore AGIP"><img src="./assets/images/agip-overview.png" alt="AGIP governance dashboard" width="1600" height="1100" loading="lazy"></a>
-            <div class="project-content"><p class="project-kind">Independent R&amp;D</p><h3>AGIP</h3><p>A local-first agent governance platform with policy simulation, access scopes, approvals, redaction, incidents, and regression checks.</p><div class="tags"><span>FastAPI</span><span>Governance</span><span>Agents</span></div><a class="project-link" href="https://github.com/danieloza/agentic-governance-intelligence-platform" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="./assets/icons/tabler-sprite.svg#brand-github"></use></svg>Source <svg class="icon" aria-hidden="true"><use href="./assets/icons/tabler-sprite.svg#arrow-up-right"></use></svg></a></div>
-          </article>
-          <article class="project-card">
-            <a class="project-image" href="https://github.com/danieloza/ai-workflow-observatory" target="_blank" rel="noopener noreferrer" aria-label="Explore AI Workflow Observatory"><img src="./assets/images/ai-workflow-observatory.png" alt="AI Workflow Observatory session and quality dashboard" width="1600" height="900" loading="lazy"></a>
-            <div class="project-content"><p class="project-kind">Independent R&amp;D</p><h3>AI Workflow Observatory</h3><p>Turns coding-session logs into workflow phases, verification signals, risk flags, cost visibility, and inspectable execution traces.</p><div class="tags"><span>Python</span><span>Observability</span><span>AI workflows</span></div><a class="project-link" href="https://github.com/danieloza/ai-workflow-observatory" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="./assets/icons/tabler-sprite.svg#brand-github"></use></svg>Source <svg class="icon" aria-hidden="true"><use href="./assets/icons/tabler-sprite.svg#arrow-up-right"></use></svg></a></div>
-          </article>
-        </div>
-        <details class="more-projects"><summary>More projects <svg class="icon chevron" aria-hidden="true"><use href="./assets/icons/tabler-sprite.svg#chevron-right"></use></svg></summary>
-          <div class="more-projects-list">
-            <a href="https://github.com/danieloza/agent-control-plane" target="_blank" rel="noopener noreferrer"><strong>Agent Control Plane</strong><span>Persistent runtime state, replay jobs, and an operator cockpit.</span></a>
-            <a href="https://github.com/danieloza/agentic-3d-asset-studio" target="_blank" rel="noopener noreferrer"><strong>Agentic 3D Asset Studio</strong><span>Provider abstraction, GLB previews, quality gates, and run replay.</span></a>
-            <a href="https://github.com/danieloza/agent-intel-mcp" target="_blank" rel="noopener noreferrer"><strong>Agent Intel MCP</strong><span>An MCP server for repository analysis and AGENTS.md patch generation.</span></a>
-            <a href="https://github.com/danieloza/agentops-control-hub" target="_blank" rel="noopener noreferrer"><strong>AgentOps Control Hub</strong><span>A React interface for approvals, audit logs, and agent governance.</span></a>
           </div>
-        </details>
+        </section>
+      </div>
+      <section id="profil" class="folio-panel folio-profile" aria-labelledby="profile-title">
+        <div class="folio-inner folio-profile-grid">
+          <figure class="emblem" aria-hidden="true">
+            <svg class="emblem-fallback" viewBox="0 0 42 32"><use href="#mark" /></svg>
+            <canvas id="emblem-canvas"></canvas>
+            <div class="emblem-shadow"></div>
+          </figure>
+          <div class="folio-profile-intro">
+            <div class="folio-index"><span class="folio-index-mark" aria-hidden="true"></span> O mnie</div>
+            <h2 class="folio-title" id="profile-title">Daniel Danek<span>.</span></h2>
+            <p class="folio-profile-lead">
+              Studiowałem psychologię na Uniwersytecie Wrocławskim. Dziś projektuję systemy AI i piszę backend
+              w Pythonie.
+            </p>
+            <p class="folio-profile-copy">
+              Zaczynam od rozmowy o tym, jak wygląda czyjś dzień pracy. W firmie usługowej pomagam rozliczać
+              wizyty. W aplikacji do analizy dokumentów zależy mi na tym, żeby użytkownik mógł łatwo sprawdzić
+              kwotę w pliku źródłowym.
+            </p>
+            <div class="profile-links">
+              <a href="https://www.linkedin.com/in/daniel-danek-aa3853231/"
+                >LinkedIn <span aria-hidden="true">↗</span></a
+              >
+              <a href="https://github.com/danieloza">GitHub <span aria-hidden="true">↗</span></a>
+              <a href="./engineering.html" hreflang="en">Profil techniczny (EN) <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="folio-inner expertise">
+          <div class="expertise-heading">
+            <div class="folio-index">
+              <span class="folio-index-mark" aria-hidden="true"></span> Współpraca
+            </div>
+            <h3>W czym mogę<br />Ci pomóc<span>?</span></h3>
+            <a class="primary-action" href="#kontakt"
+              >Porozmawiajmy <svg class="arrow" aria-hidden="true"><use href="#arr-ne" /></svg
+            ></a>
+          </div>
+          <div class="expertise-rows">
+            <details open>
+              <summary>Backend i wdrożenia w Azure</summary>
+              <p>
+                Tworzę API w Pythonie i FastAPI. Zbudowałem aplikację do przetwarzania plików PDF i arkuszy
+                Excela. Brałem też udział we wdrożeniu aplikacji klienta w Azure.
+              </p>
+            </details>
+            <details>
+              <summary>Wyszukiwanie i agenci AI</summary>
+              <p>
+                Łączę modele z dokumentami i narzędziami firmowymi. Projektuję wyszukiwanie ze wskazaniem
+                źródeł i ustalam, kiedy agent potrzebuje zgody użytkownika na wykonanie operacji.
+              </p>
+            </details>
+            <details>
+              <summary>Automatyzacja codziennej pracy</summary>
+              <p>
+                Buduję i utrzymuję narzędzia dla małych firm usługowych. Pomagają obsługiwać rezerwacje,
+                wystawiać faktury i sprawdzać dzienny utarg. Przy pracy z dokumentami łączę OCR z ręczną
+                weryfikacją danych.
+              </p>
+            </details>
+          </div>
+        </div>
       </section>
-      <section class="section reveal" id="education" aria-labelledby="education-heading">
-        <h2 id="education-heading">Education</h2>
-        <div class="education-item"><span class="company-mark" aria-hidden="true">U</span><div><h3>University of Wrocław</h3><p>Master's studies in Psychology</p></div></div>
-        <div class="education-item"><span class="company-mark" aria-hidden="true">IT</span><div><h3>IT Technical School, Wrocław</h3><p>IT-focused secondary education</p></div></div>
+      <section id="projekty" class="folio-panel folio-work" aria-labelledby="projects-title">
+        <div class="folio-inner">
+          <div class="folio-index">
+            <span class="folio-index-mark" aria-hidden="true"></span> Projekty autorskie
+          </div>
+          <div class="folio-heading-row">
+            <h2 class="folio-title" id="projects-title">Flagowe projekty<span>.</span></h2>
+            <a class="folio-quiet-link" href="./engineering.html#projects"
+              >Szczegóły techniczne (EN) <span aria-hidden="true">↗</span></a
+            >
+          </div>
+
+          <div class="folio-grid">
+            <article class="folio-project">
+              <a
+                class="folio-art"
+                href="https://github.com/danieloza/mcp-security-gateway"
+                aria-label="MCP Security Gateway na GitHubie"
+              >
+                <img
+                  src="./assets/work/gateway.webp"
+                  width="720"
+                  height="492"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+
+                <span class="folio-art-arrow" aria-hidden="true">↗</span>
+              </a>
+              <div class="folio-project-text">
+                <p class="folio-category">Bezpieczeństwo agentów</p>
+                <h3><a href="https://github.com/danieloza/mcp-security-gateway">MCP Security Gateway</a></h3>
+                <p class="folio-description">
+                  Zbudowałem bramkę, która sprawdza, czy agent może wykonać daną operację. W demo agent szuka
+                  faktury i wybiera potwierdzenie zapłaty.
+                </p>
+                <details class="project-results">
+                  <summary>Wyniki 48 zadań testowych</summary>
+                  <p>
+                    Przy dostępie do katalogu jedna korekta ścieżki zwiększyła liczbę poprawnych odczytów z 23
+                    do 29. Agent wciąż pięć razy otworzył inny plik z tego samego katalogu.
+                  </p>
+                  <div class="project-references">
+                    <a href="https://github.com/danieloza/mcp-security-gateway/blob/v0.6.0/bench/task_holdout.md"
+                      >Metoda i wyniki <span aria-hidden="true">↗</span></a>
+                    <a href="https://github.com/danieloza/mcp-security-gateway/releases/tag/v0.6.0"
+                      >v0.6.0 <span aria-hidden="true">↗</span></a>
+                    <a href="https://github.com/danieloza/mcp-security-gateway/tree/3dba27e79a78b803b9617888e0ece5a905755e4b/examples/tls_migration"
+                      >Laboratorium TLS <span aria-hidden="true">↗</span></a>
+                    <a href="https://dev.to/danieloza/i-replayed-29907-tool-poisoning-responses-through-my-mcp-gateway-twice-576e"
+                      >Analiza MCPTox <span aria-hidden="true">↗</span></a>
+                    <a href="https://dev.to/danieloza/your-mcp-server-can-change-its-tools-after-you-review-them-2kpm"
+                      >Integralność narzędzi <span aria-hidden="true">↗</span></a>
+                  </div>
+                </details>
+                <a
+                  class="folio-resource"
+                  href="https://mcp-security-gateway-sandbox.onrender.com/dashboard#agent-lab"
+                  >Obejrzyj w Agent Lab <span aria-hidden="true">↗</span></a
+                >
+              </div>
+            </article>
+            <article class="folio-project">
+              <a
+                class="folio-art"
+                href="https://github.com/danieloza/meshkeep"
+                aria-label="MeshKeep na GitHubie"
+              >
+                <img
+                  src="./assets/work/meshkeep.webp"
+                  width="720"
+                  height="492"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="folio-art-arrow" aria-hidden="true">↗</span>
+              </a>
+              <div class="folio-project-text">
+                <p class="folio-category">Produkt dla zespołów</p>
+                <h3><a href="https://github.com/danieloza/meshkeep">MeshKeep</a></h3>
+                <p class="folio-description">
+                  Stworzyłem prywatną przestrzeń AI dla małych zespołów. Każdy zespół podłącza własne modele,
+                  decyduje o dostępie do projektów i ustala limity użycia.
+                </p>
+                <a class="folio-resource" href="https://github.com/danieloza/meshkeep#product-tour"
+                  >Zobacz produkt <span aria-hidden="true">↗</span></a
+                >
+              </div>
+            </article>
+            <article class="folio-project">
+              <a
+                class="folio-art"
+                href="https://github.com/danieloza/regulated-ai-agent-platform"
+                aria-label="Regulated AI Agent Platform na GitHubie"
+              >
+                <img
+                  src="./assets/work/platform.webp"
+                  width="720"
+                  height="492"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="folio-art-arrow" aria-hidden="true">↗</span>
+              </a>
+              <div class="folio-project-text">
+                <p class="folio-category">Kontrola decyzji AI</p>
+                <h3>
+                  <a href="https://github.com/danieloza/regulated-ai-agent-platform"
+                    >Regulated AI Agent Platform</a
+                  >
+                </h3>
+                <p class="folio-description">
+                  Zaprojektowałem backend asystenta, który podaje źródła odpowiedzi. Operator może zatwierdzić
+                  operację i odtworzyć reguły, które wpłynęły na decyzję.
+                </p>
+                <a
+                  class="folio-resource"
+                  href="https://danieloza.github.io/regulated-ai-agent-platform/media/regulated-ai-workflow-explainer.mp4"
+                  >Obejrzyj demo <span aria-hidden="true">↗</span></a
+                >
+              </div>
+            </article>
+          </div>
+          <h3 class="more-title" id="more-projects">Pozostałe projekty<span>.</span></h3>
+          <ul class="project-index" aria-labelledby="more-projects">
+            <li>
+              <a href="https://github.com/danieloza/danex-rag-service">
+                <strong>Danex RAG Service</strong>
+                <span>API łączy wyszukiwanie semantyczne z SQL. Przy odpowiedzi podaje źródła i pozwala sprawdzić historię importu danych.</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/danieloza/agentic-governance-intelligence-platform">
+                <strong>AGIP</strong>
+                <span>W lokalnym środowisku testuję reguły dostępu i sprawdzam, które działania agenta wymagają zgody człowieka.</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/danieloza/ai-workflow-observatory">
+                <strong>AI Workflow Observatory</strong>
+                <span>Na podstawie logów sesji programistycznych pokazuje etapy pracy agenta, wykonane testy, ryzyka i koszty.</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/danieloza/agent-control-plane">
+                <strong>Agent Control Plane</strong>
+                <span>Panel operatora zapisuje stan agenta i pozwala odtworzyć przebieg zadania.</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/danieloza/agentic-3d-asset-studio">
+                <strong>Agentic 3D Asset Studio</strong>
+                <span>Studio łączy usługi generowania modeli 3D. Pozwala podejrzeć pliki GLB, sprawdzić ich jakość i powtórzyć proces.</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/danieloza/agent-intel-mcp">
+                <strong>Agent Intel MCP</strong>
+                <span>Serwer MCP analizuje repozytorium i proponuje zmiany w instrukcjach dla agentów w pliku AGENTS.md.</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/danieloza/agentops-control-hub">
+                <strong>AgentOps Control Hub</strong>
+                <span>W panelu zbudowanym w React operator zatwierdza działania agentów i przegląda historię decyzji.</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </li>
+          </ul>
+        </div>
       </section>
-      <section class="section contact-section reveal" id="contact" aria-labelledby="contact-heading">
-        <span class="section-badge">Contact</span><h2 id="contact-heading">Let's talk engineering.</h2>
-        <p>Have a Python backend or AI systems project in mind?<br>Send me a message and tell me what you're building.</p>
-        <div class="contact-email"><a href="mailto:kontakt.danieldanek@gmail.com">kontakt.danieldanek@gmail.com</a><button class="copy-button" type="button" aria-label="Copy email address"><svg class="icon" aria-hidden="true"><use href="./assets/icons/tabler-sprite.svg#copy"></use></svg></button></div>
-        <p class="contact-socials"><a href="https://github.com/danieloza" target="_blank" rel="noopener noreferrer">View GitHub</a><span aria-hidden="true">/</span><a href="https://www.linkedin.com/in/daniel-danek-aa3853231/" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
-        <p class="copy-status" role="status" aria-live="polite"></p>
+      <section id="kontakt" class="folio-panel folio-contact" aria-labelledby="contact-title">
+        <div class="folio-inner">
+          <div class="folio-index"><span class="folio-index-mark" aria-hidden="true"></span> Kontakt</div>
+          <div class="folio-contact-main">
+            <div>
+              <h2 class="folio-title" id="contact-title">Porozmawiajmy<span>.</span></h2>
+              <p>Szukasz AI Engineera lub programisty Pythona? Pracuję zdalnie i we Wrocławiu.</p>
+            </div>
+            <a
+              class="folio-mail-button"
+              href="mailto:kontakt.danieldanek@gmail.com"
+              aria-label="Napisz wiadomość do Daniela"
+              ><span aria-hidden="true">↗</span></a
+            >
+          </div>
+          <div class="folio-contact-links">
+            <a class="folio-email" href="mailto:kontakt.danieldanek@gmail.com"
+              >kontakt.danieldanek@gmail.com</a
+            >
+            <div class="folio-socials">
+              <a href="https://github.com/danieloza">GitHub <span aria-hidden="true">↗</span></a>
+              <a href="https://www.linkedin.com/in/daniel-danek-aa3853231/"
+                >LinkedIn <span aria-hidden="true">↗</span></a
+              >
+            </div>
+          </div>
+        </div>
       </section>
     </main>
-    <footer class="site-footer"><span>© <span id="current-year">2026</span> Daniel Danek</span><span>Built with care. Kept simple.</span></footer>
-  </div>
-  <nav class="dock" aria-label="Main navigation">
-    <a href="#top" class="dock-item" aria-label="Home" data-tooltip="Home"><svg class="icon" aria-hidden="true"><use href="./assets/icons/tabler-sprite.svg#home"></use></svg></a>
-    <a href="#projects" class="dock-item" aria-label="Projects" data-tooltip="Projects"><svg class="icon" aria-hidden="true"><use href="./assets/icons/tabler-sprite.svg#code"></use></svg></a>
-    <a href="#stack" class="dock-item" aria-label="Stack" data-tooltip="Stack"><svg class="icon" aria-hidden="true"><use href="./assets/icons/tabler-sprite.svg#stack-2"></use></svg></a>
-    <a href="#contact" class="dock-item" aria-label="Contact" data-tooltip="Contact"><svg class="icon" aria-hidden="true"><use href="./assets/icons/tabler-sprite.svg#mail"></use></svg></a>
-    <span class="dock-separator" aria-hidden="true"></span>
-    <a href="https://github.com/danieloza" class="dock-item" target="_blank" rel="noopener noreferrer" aria-label="View GitHub" data-tooltip="GitHub"><svg class="icon" aria-hidden="true"><use href="./assets/icons/tabler-sprite.svg#brand-github"></use></svg></a>
-    <a href="https://www.linkedin.com/in/daniel-danek-aa3853231/" class="dock-item" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" data-tooltip="LinkedIn"><svg class="icon" aria-hidden="true"><use href="./assets/icons/tabler-sprite.svg#brand-linkedin"></use></svg></a>
-    <span class="dock-separator" aria-hidden="true"></span>
-    <button type="button" class="dock-item theme-toggle" aria-label="Switch to dark theme" aria-pressed="false" data-tooltip="Theme"><svg class="icon theme-sun" aria-hidden="true"><use href="./assets/icons/tabler-sprite.svg#sun"></use></svg><svg class="icon theme-moon" aria-hidden="true"><use href="./assets/icons/tabler-sprite.svg#moon"></use></svg></button>
-  </nav>
-</body>
+    <footer class="folio-panel folio-footer">
+      <div class="folio-inner">
+        <span>© Daniel Danek</span>
+        <a href="#start">Wróć na górę <span aria-hidden="true">↑</span></a>
+      </div>
+    </footer>
+  </body>
 </html>

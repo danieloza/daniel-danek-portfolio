@@ -2,19 +2,23 @@
   "name": "daniel-danek-portfolio",
   "version": "1.0.0",
   "private": true,
-  "description": "Static, accessible portfolio inspired by the Magic UI portfolio layout.",
+  "description": "Daniel Danek’s bilingual 3D portfolio and English engineering profile.",
   "scripts": {
     "dev": "node scripts/serve.mjs",
     "assets": "node scripts/prepare-assets.mjs",
     "build": "node scripts/build.mjs",
+    "build:site": "npm run assets && npm run build",
     "test": "playwright test",
     "audit": "node scripts/audit.mjs",
     "check": "npm run build && npm test"
   },
   "devDependencies": {
+    "@fontsource/barlow-condensed": "^5.3.1",
     "@playwright/test": "1.63.0",
     "@tabler/icons": "3.48.0",
+    "esbuild": "^0.28.2",
     "geist": "1.7.2",
-    "lighthouse": "13.5.0"
+    "lighthouse": "13.5.0",
+    "three": "^0.187.0"
   }
 }
