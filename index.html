@@ -40,6 +40,24 @@
         />
         <path d="m8.2 12 6.8 7.1H2.9L5.7 12z" fill="currentColor" />
       </symbol>
+      <symbol id="brand-github" viewBox="0 0 24 24">
+        <path
+          d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"
+          fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+        />
+      </symbol>
+      <symbol id="brand-linkedin" viewBox="0 0 24 24">
+        <path
+          d="M8 11v5m0-8v.01M12 16v-5m4 5v-3a2 2 0 1 0-4 0M3 7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"
+          fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+        />
+      </symbol>
+      <symbol id="code" viewBox="0 0 24 24">
+        <path
+          d="m7 8-4 4 4 4m10-8 4 4-4 4M14 4l-4 16"
+          fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+        />
+      </symbol>
       <symbol id="arr-ne" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" /></symbol>
       <symbol id="arr-down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7" /></symbol>
       <symbol id="cube" viewBox="0 0 24 24">
@@ -73,7 +91,7 @@
       <div class="intro-run" id="start">
         <section class="intro" aria-labelledby="intro-name">
           <div class="motion-backdrop" aria-hidden="true">
-            <div class="back-type">DANIELOZA ✳ DANIELOZA ✳ DANIELOZA ✳ DANIELOZA ✳</div>
+            <div class="back-type">DANIELOZA <svg class="back-mark"><use href="#mark" /></svg> DANIELOZA <svg class="back-mark"><use href="#mark" /></svg> DANIELOZA <svg class="back-mark"><use href="#mark" /></svg> DANIELOZA <svg class="back-mark"><use href="#mark" /></svg></div>
             <div class="back-type">AI ENGINEER / PYTHON / AI ENGINEER / PYTHON / AI ENGINEER / PYTHON /</div>
           </div>
           <div class="hero-scene">
@@ -148,8 +166,8 @@
           <div class="skill-strip" aria-label="Technologie i specjalizacje">
             <div class="strip-track">
               <div class="strip-set">
-                <span>PYTHON</span><b>✳</b><span>SYSTEMY AGENTOWE</span><b>✳</b><span>FASTAPI</span><b>✳</b
-                ><span>LANGGRAPH</span><b>✳</b><span>RAG</span><b>✳</b><span>MCP</span><b>✳</b><span>AZURE AI</span><b>✳</b>
+                <span>PYTHON</span><svg class="strip-mark" aria-hidden="true"><use href="#mark" /></svg><span>SYSTEMY AGENTOWE</span><svg class="strip-mark" aria-hidden="true"><use href="#mark" /></svg><span>FASTAPI</span><svg class="strip-mark" aria-hidden="true"><use href="#mark" /></svg
+                ><span>LANGGRAPH</span><svg class="strip-mark" aria-hidden="true"><use href="#mark" /></svg><span>RAG</span><svg class="strip-mark" aria-hidden="true"><use href="#mark" /></svg><span>MCP</span><svg class="strip-mark" aria-hidden="true"><use href="#mark" /></svg><span>AZURE AI</span><svg class="strip-mark" aria-hidden="true"><use href="#mark" /></svg>
               </div>
             </div>
           </div>
@@ -173,10 +191,10 @@
             </p>
             <div class="profile-links">
               <a href="https://www.linkedin.com/in/daniel-danek-aa3853231/"
-                >LinkedIn <span aria-hidden="true">↗</span></a
+                ><svg class="link-icon" aria-hidden="true"><use href="#brand-linkedin" /></svg>LinkedIn <span aria-hidden="true">↗</span></a
               >
-              <a href="https://github.com/danieloza">GitHub <span aria-hidden="true">↗</span></a>
-              <a href="./engineering.html" hreflang="en">Profil techniczny (EN) <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/danieloza"><svg class="link-icon" aria-hidden="true"><use href="#brand-github" /></svg>GitHub <span aria-hidden="true">↗</span></a>
+              <a href="./engineering.html" hreflang="en"><svg class="link-icon" aria-hidden="true"><use href="#code" /></svg>Profil techniczny (EN) <span aria-hidden="true">↗</span></a>
             </div>
           </div>
         </div>
@@ -214,9 +232,6 @@
       </section>
       <section id="projekty" class="folio-panel folio-work" aria-labelledby="projects-title">
         <div class="folio-inner">
-          <div class="folio-index">
-            <span class="folio-index-mark" aria-hidden="true"></span> Projekty autorskie
-          </div>
           <div class="folio-heading-row">
             <h2 class="folio-title" id="projects-title">Flagowe projekty<span>.</span></h2>
             <a class="folio-quiet-link" href="./engineering.html#projects"
@@ -232,9 +247,9 @@
                 aria-label="MCP Security Gateway na GitHubie"
               >
                 <img
-                  src="./assets/work/gateway.webp"
-                  width="720"
-                  height="492"
+                  src="./assets/work/gateway-agent-lab.webp"
+                  width="960"
+                  height="771"
                   alt=""
                   loading="lazy"
                   decoding="async"
@@ -280,9 +295,9 @@
                 aria-label="MeshKeep na GitHubie"
               >
                 <img
-                  src="./assets/work/meshkeep.webp"
-                  width="720"
-                  height="492"
+                  src="./assets/work/meshkeep-card.webp"
+                  width="960"
+                  height="504"
                   alt=""
                   loading="lazy"
                   decoding="async"
@@ -308,9 +323,9 @@
                 aria-label="Regulated AI Agent Platform na GitHubie"
               >
                 <img
-                  src="./assets/work/platform.webp"
-                  width="720"
-                  height="492"
+                  src="./assets/work/platform-console.webp"
+                  width="960"
+                  height="600"
                   alt=""
                   loading="lazy"
                   decoding="async"
@@ -336,58 +351,150 @@
               </div>
             </article>
           </div>
-          <h3 class="more-title" id="more-projects">Pozostałe projekty<span>.</span></h3>
+          <div class="more-head">
+            <h3 class="more-title" id="more-projects">Pozostałe projekty<span>.</span></h3>
+            <p class="more-note">
+              <svg class="link-icon" aria-hidden="true"><use href="#brand-github" /></svg>Każdy projekt otwiera się na GitHubie: kod źródłowy, README i historia zmian.
+            </p>
+          </div>
           <ul class="project-index" aria-labelledby="more-projects">
             <li>
               <a href="https://github.com/danieloza/danex-rag-service">
-                <strong>Danex RAG Service</strong>
-                <span>API łączy wyszukiwanie semantyczne z SQL. Przy odpowiedzi podaje źródła i pozwala sprawdzić historię importu danych.</span>
-                <span aria-hidden="true">↗</span>
+                <img
+                  class="project-thumb"
+                  src="./assets/work/thumbs/danex-rag-service.webp"
+                  width="480"
+                  height="300"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="project-name">
+                  <strong>Danex RAG Service</strong>
+                  <span class="project-repo"><svg class="link-icon" aria-hidden="true"><use href="#brand-github" /></svg>danieloza/danex-rag-service</span>
+                </span>
+                <span class="project-desc">API łączy wyszukiwanie semantyczne z SQL. Przy odpowiedzi podaje źródła i pozwala sprawdzić historię importu danych.</span>
+                <span class="project-go" aria-hidden="true">↗</span>
               </a>
             </li>
             <li>
               <a href="https://github.com/danieloza/agentic-governance-intelligence-platform">
-                <strong>AGIP</strong>
-                <span>W lokalnym środowisku testuję reguły dostępu i sprawdzam, które działania agenta wymagają zgody człowieka.</span>
-                <span aria-hidden="true">↗</span>
+                <img
+                  class="project-thumb"
+                  src="./assets/work/thumbs/agip.webp"
+                  width="480"
+                  height="300"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="project-name">
+                  <strong>AGIP</strong>
+                  <span class="project-repo"><svg class="link-icon" aria-hidden="true"><use href="#brand-github" /></svg>danieloza/agentic-governance-intelligence-platform</span>
+                </span>
+                <span class="project-desc">W lokalnym środowisku testuję reguły dostępu i sprawdzam, które działania agenta wymagają zgody człowieka.</span>
+                <span class="project-go" aria-hidden="true">↗</span>
               </a>
             </li>
             <li>
               <a href="https://github.com/danieloza/ai-workflow-observatory">
-                <strong>AI Workflow Observatory</strong>
-                <span>Na podstawie logów sesji programistycznych pokazuje etapy pracy agenta, wykonane testy, ryzyka i koszty.</span>
-                <span aria-hidden="true">↗</span>
+                <img
+                  class="project-thumb"
+                  src="./assets/work/thumbs/ai-workflow-observatory.webp"
+                  width="480"
+                  height="300"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="project-name">
+                  <strong>AI Workflow Observatory</strong>
+                  <span class="project-repo"><svg class="link-icon" aria-hidden="true"><use href="#brand-github" /></svg>danieloza/ai-workflow-observatory</span>
+                </span>
+                <span class="project-desc">Na podstawie logów sesji programistycznych pokazuje etapy pracy agenta, wykonane testy, ryzyka i koszty.</span>
+                <span class="project-go" aria-hidden="true">↗</span>
               </a>
             </li>
             <li>
               <a href="https://github.com/danieloza/agent-control-plane">
-                <strong>Agent Control Plane</strong>
-                <span>Panel operatora zapisuje stan agenta i pozwala odtworzyć przebieg zadania.</span>
-                <span aria-hidden="true">↗</span>
+                <img
+                  class="project-thumb"
+                  src="./assets/work/thumbs/agent-control-plane.webp"
+                  width="480"
+                  height="300"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="project-name">
+                  <strong>Agent Control Plane</strong>
+                  <span class="project-repo"><svg class="link-icon" aria-hidden="true"><use href="#brand-github" /></svg>danieloza/agent-control-plane</span>
+                </span>
+                <span class="project-desc">Panel operatora zapisuje stan agenta i pozwala odtworzyć przebieg zadania.</span>
+                <span class="project-go" aria-hidden="true">↗</span>
               </a>
             </li>
             <li>
               <a href="https://github.com/danieloza/agentic-3d-asset-studio">
-                <strong>Agentic 3D Asset Studio</strong>
-                <span>Studio łączy usługi generowania modeli 3D. Pozwala podejrzeć pliki GLB, sprawdzić ich jakość i powtórzyć proces.</span>
-                <span aria-hidden="true">↗</span>
+                <img
+                  class="project-thumb"
+                  src="./assets/work/thumbs/agentic-3d-asset-studio.webp"
+                  width="480"
+                  height="300"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="project-name">
+                  <strong>Agentic 3D Asset Studio</strong>
+                  <span class="project-repo"><svg class="link-icon" aria-hidden="true"><use href="#brand-github" /></svg>danieloza/agentic-3d-asset-studio</span>
+                </span>
+                <span class="project-desc">Studio łączy usługi generowania modeli 3D. Pozwala podejrzeć pliki GLB, sprawdzić ich jakość i powtórzyć proces.</span>
+                <span class="project-go" aria-hidden="true">↗</span>
               </a>
             </li>
             <li>
               <a href="https://github.com/danieloza/agent-intel-mcp">
-                <strong>Agent Intel MCP</strong>
-                <span>Serwer MCP analizuje repozytorium i proponuje zmiany w instrukcjach dla agentów w pliku AGENTS.md.</span>
-                <span aria-hidden="true">↗</span>
+                <img
+                  class="project-thumb"
+                  src="./assets/work/thumbs/agent-intel-mcp.webp"
+                  width="480"
+                  height="300"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="project-name">
+                  <strong>Agent Intel MCP</strong>
+                  <span class="project-repo"><svg class="link-icon" aria-hidden="true"><use href="#brand-github" /></svg>danieloza/agent-intel-mcp</span>
+                </span>
+                <span class="project-desc">Serwer MCP analizuje repozytorium i proponuje zmiany w instrukcjach dla agentów w pliku AGENTS.md.</span>
+                <span class="project-go" aria-hidden="true">↗</span>
               </a>
             </li>
             <li>
               <a href="https://github.com/danieloza/agentops-control-hub">
-                <strong>AgentOps Control Hub</strong>
-                <span>W panelu zbudowanym w React operator zatwierdza działania agentów i przegląda historię decyzji.</span>
-                <span aria-hidden="true">↗</span>
+                <img
+                  class="project-thumb"
+                  src="./assets/work/thumbs/agentops-control-hub.webp"
+                  width="480"
+                  height="300"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="project-name">
+                  <strong>AgentOps Control Hub</strong>
+                  <span class="project-repo"><svg class="link-icon" aria-hidden="true"><use href="#brand-github" /></svg>danieloza/agentops-control-hub</span>
+                </span>
+                <span class="project-desc">W panelu zbudowanym w React operator zatwierdza działania agentów i przegląda historię decyzji.</span>
+                <span class="project-go" aria-hidden="true">↗</span>
               </a>
             </li>
           </ul>
+          <a class="more-cta" href="https://github.com/danieloza?tab=repositories"
+            ><svg class="link-icon" aria-hidden="true"><use href="#brand-github" /></svg>Wszystkie repozytoria na GitHubie <span aria-hidden="true">↗</span></a
+          >
         </div>
       </section>
       <section id="kontakt" class="folio-panel folio-contact" aria-labelledby="contact-title">
@@ -410,9 +517,9 @@
               >kontakt.danieldanek@gmail.com</a
             >
             <div class="folio-socials">
-              <a href="https://github.com/danieloza">GitHub <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/danieloza"><svg class="link-icon" aria-hidden="true"><use href="#brand-github" /></svg>GitHub <span aria-hidden="true">↗</span></a>
               <a href="https://www.linkedin.com/in/daniel-danek-aa3853231/"
-                >LinkedIn <span aria-hidden="true">↗</span></a
+                ><svg class="link-icon" aria-hidden="true"><use href="#brand-linkedin" /></svg>LinkedIn <span aria-hidden="true">↗</span></a
               >
             </div>
           </div>

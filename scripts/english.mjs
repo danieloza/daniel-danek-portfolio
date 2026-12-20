@@ -62,7 +62,11 @@ export const translations = [
     'Dla lokalnych firm tworzę narzędzia do obsługi rezerwacji i rozliczeń. Dla salonu zbudowałem aplikację do umawiania wizyt oraz boty na Telegramie do rejestrowania faktur i raportowania dziennego utargu.',
     'I build booking and reporting tools for local businesses. For a salon, I built an appointment app and Telegram bots that recorded invoices and summarized daily revenue.',
   ],
-  ['Projekty autorskie', 'Independent work'],
+  [
+    'Każdy projekt otwiera się na GitHubie: kod źródłowy, README i historia zmian.',
+    'Every project opens on GitHub: source code, README and commit history.',
+  ],
+  ['Wszystkie repozytoria na GitHubie', 'All repositories on GitHub'],
   ['Flagowe projekty', 'Featured projects'],
   ['Szczegóły techniczne (EN)', 'Technical details'],
   [' na GitHubie', ' on GitHub'],
