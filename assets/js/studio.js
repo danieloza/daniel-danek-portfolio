@@ -310,23 +310,50 @@ window.addEventListener('resize', () => {
 new ResizeObserver(drawOrbits).observe(document.querySelector('.orbital-plate'));
 loadPortrait();
 
+// The emblem's first render compiles shaders and builds reflection maps in one long task.
+// Start it only once the page has stopped scrolling, so it never freezes a jump such as
+// "Poznaj mnie" halfway through the hero.
+const hasScrollEnd = 'onscrollend' in window;
+let scrolling = false;
+let lastScroll = -Infinity;
+window.addEventListener(
+  'scroll',
+  () => {
+    scrolling = true;
+    lastScroll = performance.now();
+  },
+  { passive: true },
+);
+window.addEventListener('scrollend', () => (scrolling = false));
+const idle = window.requestIdleCallback ?? ((task) => setTimeout(task, 50));
+// Without scrollend, or if it never arrives, a quiet period stands in for it.
+const scrollSettled = () => performance.now() - lastScroll > (hasScrollEnd && scrolling ? 1000 : 200);
+function whenScrollSettles(task) {
+  if (!scrollSettled()) return void setTimeout(() => whenScrollSettles(task), 100);
+  idle(() => (scrollSettled() ? task() : whenScrollSettles(task)), { timeout: 300 });
+}
+
 const emblemObserver = new IntersectionObserver(
-  async (entries) => {
+  (entries) => {
     if (!entries.some((entry) => entry.isIntersecting)) return;
     emblemObserver.disconnect();
-    try {
-      if (!emblem.getContext('webgl2', { alpha: true, antialias: true })) return;
-      const { mountEmblem } = await import('./portrait-view.js');
-      moveEmblem = mountEmblem(emblem);
-      scheduleScroll();
-    } catch {
-      // The static brand mark remains available.
-      emblem.parentElement.classList.remove('rendered');
-    }
+    whenScrollSettles(mountEmblemWhenSupported);
   },
   { rootMargin: '350px' },
 );
 emblemObserver.observe(emblem);
+
+async function mountEmblemWhenSupported() {
+  try {
+    if (!emblem.getContext('webgl2', { alpha: true, antialias: true })) return;
+    const { mountEmblem } = await import('./portrait-view.js');
+    moveEmblem = mountEmblem(emblem);
+    scheduleScroll();
+  } catch {
+    // The static brand mark remains available.
+    emblem.parentElement.classList.remove('rendered');
+  }
+}
 
 const reveals = new IntersectionObserver((entries) => {
   for (const entry of entries) {

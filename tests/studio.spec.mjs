@@ -13,6 +13,8 @@ test('leads with Daniel and his work, then three flagship projects and contact',
   await expect(page.locator('a[download], a[href$=".pdf"]')).toHaveCount(0);
   await page.getByRole('link', { name: 'Poznaj mnie' }).click();
   await expect(page).toHaveURL(/#profil$/);
+  // On a software-rendered CI runner the emblem's first WebGL frame takes seconds; let it land first.
+  await expect(page.locator('.emblem')).toHaveClass(/rendered/, { timeout: 15_000 });
   await expect(page.locator('#profile-title')).toBeInViewport();
   await page.getByText('Wyszukiwanie i agenci AI', { exact: true }).click();
   await expect(page.locator('.expertise-rows details').nth(1)).toHaveAttribute('open', '');
@@ -35,6 +37,23 @@ test('leads with Daniel and his work, then three flagship projects and contact',
     ),
   ).toBe(true);
   expect(issues).toEqual([]);
+});
+
+test('the 3D emblem starts only after the jump to the profile has finished', async ({ page }) => {
+  // Its first render compiles shaders and builds reflection maps in one long task. Started mid-scroll,
+  // it froze the "Poznaj mnie" jump halfway through the hero.
+  await page.addInitScript(() => {
+    const getContext = HTMLCanvasElement.prototype.getContext;
+    HTMLCanvasElement.prototype.getContext = function (type, ...options) {
+      if (this.id === 'emblem-canvas' && type === 'webgl2') window.emblemStartedAt ??= scrollY;
+      return getContext.call(this, type, ...options);
+    };
+  });
+  await page.goto('/');
+  await page.getByRole('link', { name: 'Poznaj mnie' }).click();
+  await expect(page.locator('.emblem')).toHaveClass(/rendered/, { timeout: 15_000 });
+  const [startedAt, settledAt] = await page.evaluate(() => [window.emblemStartedAt, scrollY]);
+  expect(startedAt).toBe(settledAt);
 });
 
 test('WebGL portrait, helmet controls and scroll sequence', async ({ page }) => {
