@@ -90,6 +90,29 @@ test('WebGL portrait, helmet controls and scroll sequence', async ({ page }) => 
   expect(errors).toEqual([]);
 });
 
+test('the helmet wireframe pulses over the portrait and holds still for reduced motion', async ({ page }) => {
+  const canvas = page.locator('#portrait-canvas');
+  async function settledPortrait() {
+    await page.goto('/');
+    test.skip(await canvas.evaluate((element) => !element.getContext('webgl2')), 'needs WebGL2');
+    await expect(page.locator('.portrait-stage')).toHaveClass(/has-model/, { timeout: 12_000 });
+    await expect(page.locator('.model-poster')).toHaveCSS('opacity', '0');
+    await expect(canvas).toHaveCSS('opacity', '1');
+    // Let the intro animations around the portrait finish first.
+    await page.waitForFunction(() =>
+      [...document.querySelectorAll('.model-plane, .orbital-plate')].every((element) =>
+        element.getAnimations().every((animation) => animation.playState === 'finished'),
+      ),
+    );
+    const first = await canvas.screenshot();
+    await page.waitForTimeout(900);
+    return first.equals(await canvas.screenshot());
+  }
+  expect(await settledPortrait(), 'the wireframe should move without any input').toBe(false);
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  expect(await settledPortrait(), 'reduced motion should keep the wireframe still').toBe(true);
+});
+
 test('profile, contact and portrait survive missing WebGL and reduced motion', async ({ page }) => {
   await page.addInitScript(() => {
     const original = HTMLCanvasElement.prototype.getContext;

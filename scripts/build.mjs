@@ -12,6 +12,7 @@ const pages = new Map([
 const html = [...pages.values()].join('\n');
 const localPaths = [...html.matchAll(/(?:src|href)="\.\/([^"#?]+)(?:[^\"]*)?"/g)].map(match => match[1]);
 localPaths.push('assets/js/portrait-view.js', 'assets/portrait/danieloza.glb');
+for (const sponsor of ['redbull', 'ford', 'oracle']) localPaths.push(`assets/portrait/sponsors/${sponsor}.webp`);
 for (const path of new Set(localPaths)) {
   if (!pages.has(path) && !existsSync(resolve(root, path))) throw new Error(`Missing public asset: ${path}`);
 }

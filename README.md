@@ -37,6 +37,7 @@ With the local server running, `npm run audit` writes Lighthouse HTML/JSON repor
 - Edit the English technical archive in `engineering.html`. The language tests check all external project links in the archive against both 3D pages.
 - Layout in `assets/css/studio.css` and `assets/css/sections.css`. Scroll and input in `assets/js/studio.js`.
 - Edit the 3D viewer in `src/` and run `npm run assets` to refresh its browser bundle.
+- The F1 helmet (shell, visor, intakes and the pulsing wireframe) is modelled by `art/blender/helmet.py` and exported with the portrait. Its livery is painted in the browser by `src/helmet.js`, with sponsor decals from `assets/portrait/sponsors/`.
 - The site loads the exported GLB model and WebP poster directly. Blender 5.3 is only needed to regenerate the portrait. The script uses landmarks from the original illustration. Pass the original JPEG on the first run, or use `--use-packed` if you have the local scene in `art/blender/danieloza.blend`. This replaces the local scene and both public portrait assets.
 
 ```sh

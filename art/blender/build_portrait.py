@@ -358,12 +358,14 @@ def main():
     glass.node_tree.nodes["Principled BSDF"].inputs["Alpha"].default_value = .065
     glass.surface_render_method = "BLENDED"
     for obj in helmet:
-        obj.data.materials[0] = glass
+        # The wireframe and its outline keep their own line material.
+        if obj.name not in ("Helmet_Grid", "Helmet_Outline"):
+            obj.data.materials[0] = glass
     bpy.ops.export_scene.gltf(
         filepath=str(PUBLIC/"danieloza.glb"),export_format="GLB",
         use_selection=True,export_yup=True,export_texcoords=True,
         export_normals=True,export_materials="EXPORT",export_cameras=False,
-        export_lights=False,export_animations=False)
+        export_lights=False,export_animations=False,use_mesh_edges=True)
     for obj in helmet:
         obj.hide_render = True
     bpy.ops.render.render(write_still=True)

@@ -12,4 +12,6 @@ The interactive landing page takes scroll choreography inspiration from [Webild 
 
 Barlow Condensed is Copyright 2017 The Barlow Project Authors, distributed under SIL Open Font License 1.1. See `assets/fonts/BARLOW-LICENSE.txt`.
 
+The helmet livery is fan art based on Isack Hadjar's 2026 race helmet. The Red Bull, Ford and Oracle logos are trademarks of their owners and appear only as decoration; there is no affiliation with or endorsement by these companies.
+
 Three.js is Copyright 2010-2026 three.js authors, distributed under MIT. See `assets/js/THREE-LICENSE.txt`.

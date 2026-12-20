@@ -72,13 +72,21 @@ export async function mountPortrait(canvas, modelUrl, onFailure) {
   let previousWidth = 0;
   let previousHeight = 0;
   let previousDpr = 0;
+  // The helmet wireframe pulses only while it is drawn, on screen, and motion is welcome.
+  const still = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let onScreen = true;
+  let pulseFrame = 0;
+  let lastPulse = 0;
 
   function dispose() {
     if (disposed) return;
     disposed = true;
     cancelAnimationFrame(frame);
+    cancelAnimationFrame(pulseFrame);
     helmet?.clear();
     observer.disconnect();
+    watcher.disconnect();
+    still.removeEventListener('change', pulse);
     window.removeEventListener('resize', schedule);
     canvas.removeEventListener('webglcontextlost', handleLoss);
     geometries.forEach((geometry) => geometry.dispose());
@@ -140,17 +148,36 @@ export async function mountPortrait(canvas, modelUrl, onFailure) {
     });
   }
 
+  function pulse() {
+    if (pulseFrame || !ready || disposed || lost || !onScreen || still.matches || !helmet.pulsing()) return;
+    pulseFrame = requestAnimationFrame(function step(now) {
+      pulseFrame = 0;
+      if (disposed || lost || !onScreen || still.matches || !helmet.pulsing()) return;
+      // About 30 frames a second is smooth enough for a slow sweep.
+      if (now - lastPulse > 32) {
+        lastPulse = now;
+        helmet.tick(now);
+        schedule();
+      }
+      pulseFrame = requestAnimationFrame(step);
+    });
+  }
+
   const observer = new ResizeObserver(schedule);
+  const watcher = new IntersectionObserver(([entry]) => {
+    onScreen = entry.isIntersecting;
+    pulse();
+  });
   canvas.addEventListener('webglcontextlost', handleLoss);
   try {
     const { scene: model } = await new GLTFLoader().loadAsync(modelUrl);
     model.traverse((object) => {
-      if (!object.isMesh) return;
-      geometries.add(object.geometry);
-      if (object.name.startsWith('Helmet_')) {
+      if (object.name.startsWith('Helmet_') && (object.isMesh || object.isLineSegments)) {
         helmetParts.push(object);
         return;
       }
+      if (!object.isMesh) return;
+      geometries.add(object.geometry);
       const source = Array.isArray(object.material) ? object.material : [object.material];
       const mapped = source.map((material) => {
         materials.add(material);
@@ -174,7 +201,7 @@ export async function mountPortrait(canvas, modelUrl, onFailure) {
       shell.add(part);
       part.position.sub(origin);
     }
-    helmet = createHelmet(helmetParts, { materials, geometries, textures }, schedule);
+    helmet = createHelmet(helmetParts, { materials, geometries, textures }, schedule, new URL('sponsors/', modelUrl).href);
     model.position.sub(origin);
     pivot.add(model);
     scene.add(shell);
@@ -185,7 +212,10 @@ export async function mountPortrait(canvas, modelUrl, onFailure) {
     render();
     ready = true;
     observer.observe(canvas);
+    watcher.observe(canvas);
+    still.addEventListener('change', pulse);
     window.addEventListener('resize', schedule, { passive: true });
+    pulse();
   } catch (error) {
     dispose();
     throw error;
@@ -206,6 +236,7 @@ export async function mountPortrait(canvas, modelUrl, onFailure) {
     },
     mode(name) {
       helmet.mode(name);
+      pulse();
       const enabled = name === 'wire';
       if (disposed || wireEnabled === Boolean(enabled)) return;
       wireEnabled = Boolean(enabled);
