@@ -79,6 +79,10 @@ test('keeps the role, client work and independent evaluation consistent', async 
     await expect(page).toHaveTitle(/Agentic AI & Python Backend/);
     await expect(page.locator(archive ? '.role-label' : '.hero-role')).toHaveText('Agentic AI & Python Backend');
     const body = page.locator('main');
+    const about = page.locator(archive ? '#about' : '#profil');
+    for (const term of ['CTO', 'DANIELOZA.AI', 'voicebot', 'chatbot', 'C++', 'computer vision', 'Telegram']) {
+      await expect(about).toContainText(term);
+    }
     await expect(body).toContainText('Azure Container Registry');
     await expect(body).toContainText(polish ? 'w pełni zdalną' : 'fully remote');
     await expect(body).toContainText('B2B');

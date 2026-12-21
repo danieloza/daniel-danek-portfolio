@@ -40,8 +40,12 @@ export const translations = [
     'I build Python backends for AI agents. I test whether an agent opened the document the user actually asked for.',
   ],
   [
-    'Dla klienta pisałem kod do sprawdzania danych z plików PDF i Excela. Gdy dane wymagały wyjaśnienia, aplikacja kierowała dokument do człowieka. W projekcie open source badam, co się dzieje, gdy agent wybierze niewłaściwy plik, choć ma prawo go odczytać.',
-    'For a client, I wrote code to validate data from PDFs and Excel files and flag exceptions for human review. In my open-source work, I study what happens when an agent picks the wrong file even though it has permission to read it.',
+    'Jako współzałożyciel i CTO DANIELOZA.AI współtworzyłem platformę B2B dla voicebotów i chatbotów. Pracowałem też nad algorytmami.',
+    'I co-founded DANIELOZA.AI and served as CTO. I helped build a B2B platform for voicebots and chatbots and contributed to algorithm development.',
+  ],
+  [
+    'W telekomunikacji pisałem niskopoziomowy kod w C++, pracowałem nad projektami z zakresu wizji komputerowej (computer vision) i optymalizowałem algorytmy. Tworzyłem też chatboty na Telegramie.',
+    'In telecommunications, I wrote low-level C++ code, worked on computer vision projects and optimized algorithms. I also built Telegram chatbots.',
   ],
   ['Profil techniczny (EN)', 'Technical profile'],
   ['Współpraca', 'Working together'],
@@ -49,8 +53,8 @@ export const translations = [
   ['Porozmawiajmy', 'Let’s talk'],
   ['Backend i wdrożenia w Azure', 'Backend development and Azure deployments'],
   [
-    'Buduję API w FastAPI. Przy wdrożeniu aplikacji klienta w Azure diagnozowałem problemy z pobieraniem obrazów z Azure Container Registry przez klaster AKS. Sprawdzałem uprawnienia tożsamości zarządzanej.',
-    'I build APIs with FastAPI. During a client deployment on Azure, I investigated why AKS could not pull an image from Azure Container Registry. I checked the permissions assigned to the managed identity.',
+    'Dla klienta pisałem kod do sprawdzania danych z plików PDF i Excela. Dokumenty z rozbieżnościami trafiały do ręcznej weryfikacji. Przy wdrożeniu w Azure sprawdzałem, czy klaster AKS ma uprawnienia do pobierania obrazów z Azure Container Registry.',
+    'For a client, I wrote code to validate data from PDFs and Excel files and flag exceptions for human review. During deployment, I checked whether AKS had permission to pull images from Azure Container Registry.',
   ],
   ['Wyszukiwanie i agenci AI', 'Search and AI agents'],
   [
