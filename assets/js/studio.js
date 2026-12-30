@@ -364,7 +364,7 @@ const reveals = new IntersectionObserver((entries) => {
   }
 });
 for (const item of document.querySelectorAll(
-  '.folio-profile-intro,.expertise,.folio-project,.folio-contact-main',
+  '.folio-profile-intro,.expertise,.folio-project,.folio-demo,.folio-contact-main',
 )) {
   if (item.getBoundingClientRect().top > innerHeight && !motion.matches) item.classList.add('entering');
   reveals.observe(item);

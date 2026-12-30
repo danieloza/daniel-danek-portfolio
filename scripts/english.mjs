@@ -101,6 +101,79 @@ export const translations = [
     'I designed the backend for an assistant that cites its sources. Operators can approve an action and replay the rules behind a decision.',
   ],
   ['Obejrzyj demo', 'Watch the demo'],
+  ['/?demo=true&amp;lang=pl', '/?demo=true&amp;lang=en'],
+  ['bazarek-atlas-pl.webp', 'bazarek-atlas-en.webp'],
+  ['cfd-simulator-pl.webp', 'cfd-simulator-en.webp'],
+  ['class="demo-tag">Interaktywne demo', 'class="demo-tag">Interactive Demo'],
+  ['Interaktywne demo<span>', 'Interactive demos<span>'],
+  [
+    'Dwie aplikacje jednego ekosystemu. Otwierają się od razu, bez konta i bez prawdziwych pieniędzy.',
+    'Two apps from one ecosystem. Both open right away, with no account and no real money involved.',
+  ],
+  ['Interaktywna platforma giełdowa', 'Interactive Stock Market Platform'],
+  [
+    'Gra giełdowa dla społeczności. Gracz wybiera cztery spółki na cały rok, a wyniki drużyn widać w rankingu, na globusie i na mapie ciepła.',
+    'A stock market game for online communities. Players pick four companies for the whole year, and team results show up in a ranking, on a globe and on a heatmap.',
+  ],
+  [
+    'Zaprojektowałem i zbudowałem wyszukiwarkę ponad 31 tys. spółek z 43 krajów, interaktywny globus, porównywarkę portfeli oraz animowaną scenę otwierającą w WebGL2.',
+    'I designed and built the search across more than 31,000 companies from 43 countries, the interactive globe, the portfolio comparison and the animated WebGL2 opening scene.',
+  ],
+  ['<dt>Zakres</dt>', '<dt>Scope</dt>'],
+  ['<dt>Technologie</dt>', '<dt>Stack</dt>'],
+  [
+    'Wizualizacja danych finansowych, integracje danych rynkowych, panele interaktywne, zarządzanie portfelem, grywalizacja, infrastruktura w chmurze i architektura backendu',
+    'Financial data visualization, market data integrations, interactive dashboards, portfolio management, stock market gamification, cloud infrastructure and backend architecture',
+  ],
+  ['Wyzwania techniczne', 'Technical challenges'],
+  [
+    'Katalog spółek jest przeszukiwany w przeglądarce, więc wyniki pojawiają się podczas pisania, bez pytania serwera o każdą literę.',
+    'The company catalog is searched in the browser, so results appear as you type without a server request for every keystroke.',
+  ],
+  [
+    'Język zmienia się bez przeładowania strony. Rozpoczęty skład, filtry i otwarte okna zostają na miejscu.',
+    'Switching the language never reloads the page. A half-built lineup, filters and open dialogs stay as they were.',
+  ],
+  [
+    'Gość widzi zmyślony i podpisany sezon. Prawdziwe konta i wyniki są od niego oddzielone.',
+    'Guests see a made-up season that is clearly labeled. Real accounts and results are kept separate from it.',
+  ],
+  [
+    'Niezależna koncepcja modernizacji Bazarka Finansowego, bez powiązania z autorem oryginału.',
+    'An independent redesign concept for Bazarek Finansowy, not affiliated with the author of the original.',
+  ],
+  ['Otwórz demo', 'Live Demo'],
+  ['Bez rejestracji', 'No sign-up required'],
+  ['Wirtualny trading i symulacja ryzyka', 'Virtual Trading &amp; Risk Simulation Platform'],
+  [
+    'Symulator kontraktów CFD na wirtualnych środkach. Otwierasz pozycję long albo short po kursie z prawdziwego rynku, ustawiasz dźwignię, stop loss i take profit, a wynik i ryzyko zmieniają się na bieżąco.',
+    'A CFD simulator that runs on virtual funds. Open a long or short position at a real market quote, set leverage, stop loss and take profit, then watch your P/L and risk update as the price moves.',
+  ],
+  [
+    'Zaprojektowałem i zbudowałem silnik transakcji, wykres i serwer gry. Te same reguły rozliczają pozycję w przeglądarce i na serwerze.',
+    'I designed and built the trading engine, the chart and the game server. The same rules settle a position in the browser and on the server.',
+  ],
+  [
+    'Silnik symulacji transakcji, obsługa pozycji, obliczenia finansowe, przetwarzanie danych rynkowych, zarządzanie ryzykiem, interaktywne wykresy, zarządzanie stanem i backend',
+    'Trading simulation engine, position management, financial calculations, market data processing, risk management, interactive charts, state management and backend engineering',
+  ],
+  [
+    'Na serwerze zlecenie czeka na pierwszą cenę, która powstała po kliknięciu. Opóźniony kurs nie daje więc przewagi.',
+    'On the server, an order waits for the first price formed after the click, so a delayed quote gives nobody an edge.',
+  ],
+  [
+    'Polecenia graczy ustawia w kolejce jeden Durable Object. Dwa zlecenia wysłane naraz nie wydadzą tych samych środków.',
+    'A single Durable Object queues every player command, so two orders sent at once can’t spend the same funds.',
+  ],
+  [
+    'Każdy gość dostaje własny rachunek w swojej karcie przeglądarki. Nie ma dostępu do kont ani rankingu graczy.',
+    'Each guest gets a separate account inside their own browser tab, with no access to player accounts or the real ranking.',
+  ],
+  [
+    'Na start 10 000 $ wirtualnych środków. Rywale w demo są symulowani.',
+    'You start with $10,000 in virtual funds. The rivals in the demo are simulated.',
+  ],
+  ['Uruchom symulator', 'Launch Simulator'],
   ['Pozostałe projekty', 'More projects'],
   [
     'API łączy wyszukiwanie semantyczne z SQL. Przy odpowiedzi podaje źródła i pozwala sprawdzić historię importu danych.',

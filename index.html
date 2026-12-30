@@ -354,6 +354,84 @@
               </div>
             </article>
           </div>
+          <div class="more-head demo-head">
+            <h3 class="more-title" id="demos-title">Interaktywne demo<span>.</span></h3>
+            <p class="more-note">Dwie aplikacje jednego ekosystemu. Otwierają się od razu, bez konta i bez prawdziwych pieniędzy.</p>
+          </div>
+          <div class="demo-grid" role="group" aria-labelledby="demos-title">
+            <article class="folio-demo">
+              <a class="demo-art folio-art" href="https://bazarek-cfd.danieloza.workers.dev/?demo=true&amp;lang=pl" tabindex="-1" aria-hidden="true">
+                <img src="./assets/work/bazarek-atlas-pl.webp" width="1440" height="900" alt="" loading="lazy" decoding="async" />
+              </a>
+              <p class="folio-category">Interaktywna platforma giełdowa</p>
+              <div class="demo-name">
+                <h4>Bazarek 2.0</h4>
+                <p class="demo-tag">Interaktywne demo</p>
+              </div>
+              <p class="folio-description">Gra giełdowa dla społeczności. Gracz wybiera cztery spółki na cały rok, a wyniki drużyn widać w rankingu, na globusie i na mapie ciepła.</p>
+              <p class="folio-description">Zaprojektowałem i zbudowałem wyszukiwarkę ponad 31 tys. spółek z 43 krajów, interaktywny globus, porównywarkę portfeli oraz animowaną scenę otwierającą w WebGL2.</p>
+              <dl class="demo-facts">
+                <div>
+                  <dt>Zakres</dt>
+                  <dd>Wizualizacja danych finansowych, integracje danych rynkowych, panele interaktywne, zarządzanie portfelem, grywalizacja, infrastruktura w chmurze i architektura backendu</dd>
+                </div>
+                <div>
+                  <dt>Technologie</dt>
+                  <dd>React, TypeScript, Vite, Tailwind CSS, WebGL2, D3, TradingView, Vercel Functions, Cloudflare Workers, Playwright</dd>
+                </div>
+              </dl>
+              <details class="demo-notes">
+                <summary>Wyzwania techniczne</summary>
+                <ul>
+                  <li>Katalog spółek jest przeszukiwany w przeglądarce, więc wyniki pojawiają się podczas pisania, bez pytania serwera o każdą literę.</li>
+                  <li>Język zmienia się bez przeładowania strony. Rozpoczęty skład, filtry i otwarte okna zostają na miejscu.</li>
+                  <li>Gość widzi zmyślony i podpisany sezon. Prawdziwe konta i wyniki są od niego oddzielone.</li>
+                </ul>
+              </details>
+              <p class="demo-legal">Niezależna koncepcja modernizacji Bazarka Finansowego, bez powiązania z autorem oryginału.</p>
+              <div class="demo-actions">
+                <a class="primary-action" href="https://bazarek-cfd.danieloza.workers.dev/?demo=true&amp;lang=pl">Otwórz demo <span aria-hidden="true">↗</span></a>
+                <a class="demo-code" href="https://github.com/danieloza/bazarek-2027#bazarek-20"><svg class="link-icon" aria-hidden="true"><use href="#brand-github" /></svg>GitHub</a>
+                <span class="demo-free">Bez rejestracji</span>
+              </div>
+            </article>
+            <article class="folio-demo">
+              <a class="demo-art folio-art" href="https://bazarek-cfd.danieloza.workers.dev/?demo=true&amp;lang=pl#cfd" tabindex="-1" aria-hidden="true">
+                <img src="./assets/work/cfd-simulator-pl.webp" width="1440" height="900" alt="" loading="lazy" decoding="async" />
+              </a>
+              <p class="folio-category">Wirtualny trading i symulacja ryzyka</p>
+              <div class="demo-name">
+                <h4>CFD Trading Simulator</h4>
+                <p class="demo-tag">Interaktywne demo</p>
+              </div>
+              <p class="folio-description">Symulator kontraktów CFD na wirtualnych środkach. Otwierasz pozycję long albo short po kursie z prawdziwego rynku, ustawiasz dźwignię, stop loss i take profit, a wynik i ryzyko zmieniają się na bieżąco.</p>
+              <p class="folio-description">Zaprojektowałem i zbudowałem silnik transakcji, wykres i serwer gry. Te same reguły rozliczają pozycję w przeglądarce i na serwerze.</p>
+              <dl class="demo-facts">
+                <div>
+                  <dt>Zakres</dt>
+                  <dd>Silnik symulacji transakcji, obsługa pozycji, obliczenia finansowe, przetwarzanie danych rynkowych, zarządzanie ryzykiem, interaktywne wykresy, zarządzanie stanem i backend</dd>
+                </div>
+                <div>
+                  <dt>Technologie</dt>
+                  <dd>React, TypeScript, Cloudflare Workers, Durable Objects, SQLite, WebSocket, OAuth, Kraken, Yahoo Finance, Hyperliquid, Playwright</dd>
+                </div>
+              </dl>
+              <details class="demo-notes">
+                <summary>Wyzwania techniczne</summary>
+                <ul>
+                  <li>Na serwerze zlecenie czeka na pierwszą cenę, która powstała po kliknięciu. Opóźniony kurs nie daje więc przewagi.</li>
+                  <li>Polecenia graczy ustawia w kolejce jeden Durable Object. Dwa zlecenia wysłane naraz nie wydadzą tych samych środków.</li>
+                  <li>Każdy gość dostaje własny rachunek w swojej karcie przeglądarki. Nie ma dostępu do kont ani rankingu graczy.</li>
+                </ul>
+              </details>
+              <p class="demo-legal">Na start 10 000 $ wirtualnych środków. Rywale w demo są symulowani.</p>
+              <div class="demo-actions">
+                <a class="primary-action" href="https://bazarek-cfd.danieloza.workers.dev/?demo=true&amp;lang=pl#cfd">Uruchom symulator <span aria-hidden="true">↗</span></a>
+                <a class="demo-code" href="https://github.com/danieloza/bazarek-2027#cfd-trading-simulator"><svg class="link-icon" aria-hidden="true"><use href="#brand-github" /></svg>GitHub</a>
+                <span class="demo-free">Bez rejestracji</span>
+              </div>
+            </article>
+          </div>
           <div class="more-head">
             <h3 class="more-title" id="more-projects">Pozostałe projekty<span>.</span></h3>
             <p class="more-note">
