@@ -22,7 +22,7 @@ for (const { path, lang, title, tag, free, open, launch, solo, other } of versio
     await expect(page.locator('#demos-title')).toHaveText(title);
     await expect(list.locator('h4')).toHaveText(['Bazarek 2.0', 'CFD Trading Simulator']);
     for (const card of await list.all()) {
-      await expect(card.locator('.demo-tag')).toHaveText(tag);
+      await expect(card.getByText(tag, { exact: true })).toHaveCount(0);
       await expect(card).toContainText(free);
       expect(await card.innerText()).not.toMatch(other);
     }

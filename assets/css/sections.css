@@ -530,34 +530,8 @@
   margin-bottom: 1.5rem;
   border-radius: 6px;
 }
-.demo-name {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.5rem 1rem;
-  margin: 0.55rem 0 0.85rem;
-}
-.folio-panel .demo-tag {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  padding: 0.42rem 0.75rem;
-  font-size: 0.78rem;
-  font-weight: 550;
-  line-height: 1;
-  color: #d9c9fb;
-  border: 1px solid #7f6898;
-  border-radius: 999px;
-}
-.demo-tag::before {
-  content: '';
-  width: 0.45rem;
-  height: 0.45rem;
-  background: var(--folio-accent);
-  border-radius: 50%;
-}
 .folio-demo h4 {
-  margin: 0;
+  margin: 0.55rem 0 0.85rem;
   font-size: clamp(1.75rem, 2.6vw, 3.1rem);
   font-weight: 530;
   line-height: 1.07;

@@ -104,7 +104,6 @@ export const translations = [
   ['/?demo=true&amp;lang=pl', '/?demo=true&amp;lang=en'],
   ['bazarek-atlas-pl.webp', 'bazarek-atlas-en.webp'],
   ['cfd-simulator-pl.webp', 'cfd-simulator-en.webp'],
-  ['class="demo-tag">Interaktywne demo', 'class="demo-tag">Interactive Demo'],
   ['Interaktywne demo<span>', 'Interactive demos<span>'],
   [
     'Dwie aplikacje jednego ekosystemu. Otwierają się od razu, bez konta i bez prawdziwych pieniędzy.',
